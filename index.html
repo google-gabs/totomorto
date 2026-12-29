@@ -81,6 +81,12 @@
   .toplinks{display:flex;gap:6px}
   .toplinks button{background:none;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.95rem}
   .toplinks button.active{color:#111;background:var(--accent);border-color:var(--accent);font-weight:700}
+
+  .champ{text-align:center;background:linear-gradient(160deg,#2a2410,var(--card));border:1px solid var(--accent);border-radius:16px;padding:22px 16px;margin-bottom:16px}
+  .champ .cup{font-size:2.6rem}
+  .champ .yr{color:var(--muted);margin-top:6px}
+  .champ .wn{font-size:1.9rem;font-weight:900;color:var(--accent)}
+  .pal .titles{color:var(--accent);letter-spacing:2px}
   footer{color:#6b707c;font-size:.85rem;text-align:center;margin-top:30px}
 </style>
 </head>
@@ -214,7 +220,9 @@ fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => {
   ysel.innerHTML = years.map(y => `<option value="${y}">${y}</option>`).join('');
   ysel.value = year;
   ysel.onchange = () => { year = ysel.value; saveHash(); render(); };
-  document.getElementById('palmares').innerHTML = d.palmares.map(p => `<div class="pal"><span class="yr">${p.year}</span><span class="wn">${p.winner}</span></div>`).join('');
+  const counts={}; d.palmares.forEach(p=>p.winner.split(' e ').forEach(w=>counts[w]=(counts[w]||0)+1));
+  const last=d.palmares[0];
+  document.getElementById('palmares').innerHTML = `<div class="champ"><div class="cup">🏆</div><div class="yr">Campione ${last.year}</div><div class="wn">${last.winner}</div></div>` + d.palmares.slice(1).map(p => `<div class="pal"><span class="yr">${p.year}</span><span class="wn">${p.winner}</span><span class="titles">${'★'.repeat(Math.max(...p.winner.split(' e ').map(w=>counts[w]||1)))}</span></div>`).join('');
   document.getElementById('updated').textContent = 'Aggiornato il ' + d.updatedAt.split('-').reverse().join('/') + ' · Controllo decessi quotidiano automatico';
   render();
 });
