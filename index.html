@@ -101,7 +101,7 @@
   <button data-tab="decessi">Decessi</button>
 </nav>
 <main>
-  <section id="tab-classifica" class="active"><div id="standings"></div><h2 style="margin:28px 0 10px;font-size:1.15rem">Andamento in classifica</h2><div id="chart"></div></section>
+  <section id="tab-classifica" class="active"><div id="standings"></div><div id="chartwrap"><h2 style="margin:28px 0 10px;font-size:1.15rem">Andamento in classifica</h2><div id="chart"></div></div></section>
   <section id="tab-squadre"><div id="formations"></div></section>
   <section id="tab-decessi"><div id="deaths"></div></section>
   <section id="tab-palmares"><div id="palmares"></div></section>
@@ -141,7 +141,7 @@ const COLORS=['#ffd54d','#4fc3f7','#9ccc65','#ff8a65','#ba68c8','#4db6ac','#f062
 let chartOff=new Set();
 function renderChart(s){
   const el=document.getElementById('chart');
-  if(!s.standings.length){el.innerHTML=comingSoon();return;}
+  document.getElementById('chartwrap').style.display=s.standings.length?'':'none'; if(!s.standings.length){el.innerHTML='';return;}
   const dates=[...new Set(s.deathLog.map(x=>x.date))].sort();
   const series=s.standings.map((st,i)=>{
     let cum=0; const pts=dates.map(dt=>{
