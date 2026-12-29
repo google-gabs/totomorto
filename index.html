@@ -138,6 +138,7 @@ function initials(name){const w=name.replace(/["“”]/g,'').split(/\s+/).filte
 function pitch(f){
   const parts=(f.module||'').split('-').map(Number).filter(n=>n>0);
   const rows=[1,...parts];
+  while(rows.reduce((a,b)=>a+b,0)>f.starters.length && rows[rows.length-1]>1) rows[rows.length-1]--;
   if(rows.reduce((a,b)=>a+b,0)!==f.starters.length) return `<div class="cols"><div><h4>Titolari</h4><ul>${f.starters.map(person).join('')}</ul></div></div>`;
   let i=0;
   return `<div class="pitch">${rows.map(n=>`<div class="prow">${f.starters.slice(i,i+=n).map(p=>`<div class="player ${p.state==='dead'?'dead':''}"><div class="avatar">${initials(p.name)}</div><span class="${p.state==='dead'?'dname':''}">${p.name}</span>${p.badge?`<span class="badge">${p.badge}</span>`:''}${p.points!=null?`<span class="pts-badge">+${fmt(p.points)}</span>`:''}</div>`).join('')}</div>`).join('')}</div>`;
