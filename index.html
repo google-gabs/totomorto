@@ -92,7 +92,7 @@ function render() {
     d.style.display = d.style.display === 'none' ? '' : 'none';
   });
   document.getElementById('formations').innerHTML = s.formations.length
-    ? s.formations.map((f, i) => `<div class="card"><h3 class="fhead" data-i="${i}" style="cursor:pointer">${f.participant} — ${f.teamName} <span class="team">▾</span></h3><div class="fbody" id="fbody-${i}" style="display:none"><p class="meta">${f.module} · Allenatore: ${f.coach}</p><div class="cols"><div><h4>Titolari</h4><ul>${f.starters.map(person).join('')}</ul></div><div><h4>Riserve</h4><ol>${f.reserves.map(person).join('')}</ol></div></div></div></div>`).join('')
+    ? s.formations.map((f, i) => `<div class="card"><div class="fhead" data-i="${i}" style="cursor:pointer"><h3>${f.teamName} <span class="team">▾</span></h3><p class="meta" style="margin:0">${f.participant}</p></div><div class="fbody" id="fbody-${i}" style="display:none"><p class="meta" style="margin-top:10px">${f.module}</p><div class="cols"><div><h4>Titolari</h4><ul>${f.starters.map(person).join('')}</ul></div><div><h4>Riserve</h4><ol>${f.reserves.map(person).join('')}</ol></div></div><h4 style="margin:14px 0 6px;color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.05em">Allenatore</h4><ul><li>${f.coach}</li></ul></div></div>`).join('')
     : `<p class="empty">Nessuna squadra caricata per il ${year}.</p>`;
   document.querySelectorAll('#formations .fhead').forEach(h => h.onclick = () => {
     const b = document.getElementById('fbody-' + h.dataset.i);
