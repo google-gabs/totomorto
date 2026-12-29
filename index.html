@@ -66,6 +66,14 @@
   .legend button{background:var(--card2);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:5px 12px;cursor:pointer;font-size:.88rem}
   .legend button.off{opacity:.35}
   .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+
+  .pal{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 18px;margin:8px 0}
+  .pal .yr{color:var(--muted);font-weight:700}
+  .pal .wn{font-weight:800;font-size:1.08rem}
+  .pal:first-child{border-color:var(--accent)}
+  .rule h4{margin:18px 0 6px;color:var(--accent);font-size:.92rem;text-transform:uppercase;letter-spacing:.05em}
+  .rule h4:first-child{margin-top:0}
+  .rule p{margin:0;color:#d7dae2;line-height:1.5}
   footer{color:#6b707c;font-size:.85rem;text-align:center;margin-top:30px}
 </style>
 </head>
@@ -89,17 +97,20 @@
   <section id="tab-decessi"><div id="deaths"></div></section>
   <section id="tab-palmares"><div id="palmares"></div></section>
   <section id="tab-regolamento">
-    <div class="card"><h3>Regolamento ufficiale</h3>
-    <ul>
-      <li>Ogni squadra è composta da 11 titolari, 11 riserve e 1 allenatore. Nome e modulo sono necessari sebbene irrilevanti ai fini del punteggio.</li>
-      <li>La stagione termina allo scoccare della mezzanotte tra il 31 dicembre e il 1° gennaio. Le nuove formazioni possono essere presentate dal 1° gennaio; l'ultima data utile è stabilita di anno in anno.</li>
-      <li>La stessa persona può essere inserita da più partecipanti, senza limite.</li>
-      <li>Punti per un decesso: 100 − età effettiva al giorno della morte.</li>
-      <li>Titolari 100% dei punti, riserve 50%. Le riserve sono in ordine di ingresso: alla morte di un titolare entra la prima riserva in vita.</li>
-      <li>Capitano (C) ×2, allenatore (A) ×1,5. In ogni rosa almeno un titolare (U) di età ≤ 50 anni.</li>
-      <li>Vietati nuovi inserimenti con malattie terminali, cancro o gravi patologie; eccezione per chi era già in rosa alla rivelazione della malattia. Casi particolari decisi dall'ALTO CONCILIO DEL TOTOMORTO.</li>
-      <li>Non esistono finestre di mercato intermedie.</li>
-    </ul></div>
+    <div class="card rule">
+      <h4>La squadra</h4>
+      <p>11 titolari, 11 riserve e 1 allenatore. Nome e modulo sono obbligatori, anche se non contano per il punteggio. La stessa persona può essere scelta da più partecipanti, senza limite.</p>
+      <h4>I punti</h4>
+      <p>Quando una persona in lista muore: <strong>100 − età alla morte</strong>. Titolari e subentrati prendono il 100%, chi muore in panchina il 50%.</p>
+      <h4>Capitano, under, allenatore</h4>
+      <p>Il capitano (C) vale doppio, l'allenatore una volta e mezza. In ogni rosa ci deve essere almeno un titolare (U) di età ≤ 50 anni.</p>
+      <h4>Le riserve</h4>
+      <p>Sono in ordine di ingresso: alla morte di un titolare entra in campo la prima riserva ancora in vita.</p>
+      <h4>La stagione</h4>
+      <p>Dal 1° gennaio alla mezzanotte del 31 dicembre. Le formazioni si presentano dal 1° gennaio, entro la data stabilita ogni anno. Nessuna finestra di mercato intermedia.</p>
+      <h4>Divieti</h4>
+      <p>Vietati nuovi inserimenti con malattie terminali, cancro o gravi patologie — eccezione per chi era già in rosa quando la malattia è stata rivelata. I casi particolari li decide l'<strong>ALTO CONCILIO DEL TOTOMORTO</strong>.</p>
+    </div>
   </section>
   <footer id="updated"></footer>
 </main>
@@ -192,7 +203,7 @@ fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => {
   }
   document.getElementById('years').innerHTML = years.map(y => `<button data-year="${y}">${y}</button>`).join('');
   document.querySelectorAll('#years button').forEach(b => b.onclick = () => { year = b.dataset.year; saveHash(); render(); });
-  document.getElementById('palmares').innerHTML = `<div class="card"><ul>${d.palmares.map(p => `<li>🏆 ${p.year}: <strong>${p.winner}</strong></li>`).join('')}</ul></div>`;
+  document.getElementById('palmares').innerHTML = d.palmares.map(p => `<div class="pal"><span class="yr">${p.year}</span><span class="wn">${p.winner}</span></div>`).join('');
   document.getElementById('updated').textContent = 'Aggiornato il ' + d.updatedAt.split('-').reverse().join('/') + ' · Controllo decessi quotidiano automatico';
   render();
 });
