@@ -222,7 +222,7 @@ fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => {
   ysel.onchange = () => { year = ysel.value; saveHash(); render(); };
   const counts={}; d.palmares.forEach(p=>p.winner.split(' e ').forEach(w=>counts[w]=(counts[w]||0)+1));
   const last=d.palmares[0];
-  document.getElementById('palmares').innerHTML = `<div class="champ"><div class="cup">🏆</div><div class="yr">Campione ${last.year}</div><div class="wn">${last.winner}</div></div>` + d.palmares.slice(1).map(p => `<div class="pal"><span class="yr">${p.year}</span><span class="wn">${p.winner}</span><span class="titles">${'★'.repeat(Math.max(...p.winner.split(' e ').map(w=>counts[w]||1)))}</span></div>`).join('');
+  document.getElementById('palmares').innerHTML = `<div class="champ"><div class="cup">🏆</div><div class="yr">Campione ${last.year}</div><div class="wn">${last.winner}</div></div>` + d.palmares.slice(1).map(p => `<div class="pal"><span class="yr">${p.year}</span><span class="wn">${p.winner.split(' e ').join(' · ')}${p.winner.includes(' e ')?' <span class="team">(ex aequo)</span>':''}</span><span class="titles">${'★'.repeat(Math.max(...p.winner.split(' e ').map(w=>counts[w]||1)))}</span></div>`).join('');
   document.getElementById('updated').textContent = 'Aggiornato il ' + d.updatedAt.split('-').reverse().join('/') + ' · Controllo decessi quotidiano automatico';
   render();
 });
