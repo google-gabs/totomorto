@@ -210,91 +210,201 @@
      "age": 96,
      "date": "2026-12-22",
      "detail": "Thomas · Koj",
-     "name": "Clint Eastwood"
+     "name": "Clint Eastwood",
+     "awards": [
+      {
+       "participant": "Koj",
+       "points": 4
+      },
+      {
+       "participant": "Thomas",
+       "points": 4
+      }
+     ]
     },
     {
      "age": 96,
      "date": "2026-12-02",
      "detail": "Thomas",
-     "name": "Warren Buffett"
+     "name": "Warren Buffett",
+     "awards": [
+      {
+       "participant": "Thomas",
+       "points": 4
+      }
+     ]
     },
     {
      "age": 93,
      "date": "2026-12-01",
      "detail": "Koj",
-     "name": "Michael Caine"
+     "name": "Michael Caine",
+     "awards": [
+      {
+       "participant": "Koj",
+       "points": 3.5
+      }
+     ]
     },
     {
      "age": 91,
      "date": "2026-11-19",
      "detail": "Tullo",
-     "name": "Corrado Augias"
+     "name": "Corrado Augias",
+     "awards": [
+      {
+       "participant": "Tullo",
+       "points": 9
+      }
+     ]
     },
     {
      "age": 96,
      "date": "2026-10-11",
      "detail": "Marco",
-     "name": "Wilma De Angelis"
+     "name": "Wilma De Angelis",
+     "awards": [
+      {
+       "participant": "Marco",
+       "points": 4
+      }
+     ]
     },
     {
      "age": 80,
      "date": "2026-08-25",
      "detail": "Gab",
-     "name": "Dolly Parton"
+     "name": "Dolly Parton",
+     "awards": [
+      {
+       "participant": "Gab",
+       "points": 10.0
+      }
+     ]
     },
     {
      "age": 86,
      "date": "2026-08-06",
      "detail": "Tullo",
-     "name": "Francesco Guccini"
+     "name": "Francesco Guccini",
+     "awards": [
+      {
+       "participant": "Tullo",
+       "points": 14
+      }
+     ]
     },
     {
      "age": 86,
      "date": "2026-07-11",
      "detail": "Brando",
-     "name": "Peppino di Capri"
+     "name": "Peppino di Capri",
+     "awards": [
+      {
+       "participant": "Brando",
+       "points": 7
+      }
+     ]
     },
     {
      "age": 95,
      "date": "2026-06-16",
      "detail": "Tullo",
-     "name": "Camillo Ruini"
+     "name": "Camillo Ruini",
+     "awards": [
+      {
+       "participant": "Tullo",
+       "points": 2.5
+      }
+     ]
     },
     {
      "age": 91,
      "date": "2026-03-24",
      "detail": "Koj · Serena",
-     "name": "Gino Paoli"
+     "name": "Gino Paoli",
+     "awards": [
+      {
+       "participant": "Koj",
+       "points": 9
+      },
+      {
+       "participant": "Serena",
+       "points": 9
+      }
+     ]
     },
     {
      "age": 84,
      "date": "2026-03-19",
      "detail": "Thomas · Sergio",
-     "name": "Umberto Bossi"
+     "name": "Umberto Bossi",
+     "awards": [
+      {
+       "participant": "Sergio",
+       "points": 8
+      },
+      {
+       "participant": "Thomas",
+       "points": 16
+      }
+     ]
     },
     {
      "age": 86,
      "date": "2026-03-01",
      "detail": "Filo · Thomas",
-     "name": "Ali Khamenei"
+     "name": "Ali Khamenei",
+     "awards": [
+      {
+       "participant": "Filo",
+       "points": 14
+      },
+      {
+       "participant": "Thomas",
+       "points": 14
+      }
+     ]
     },
     {
      "age": 95,
      "date": "2026-02-16",
      "detail": "Sergio · Marco",
-     "name": "Robert Duvall"
+     "name": "Robert Duvall",
+     "awards": [
+      {
+       "participant": "Marco",
+       "points": 2.5
+      },
+      {
+       "participant": "Sergio",
+       "points": 5
+      }
+     ]
     },
     {
      "age": 96,
      "date": "2026-02-09",
      "detail": "Sergio",
-     "name": "Antonino Zichichi"
+     "name": "Antonino Zichichi",
+     "awards": [
+      {
+       "participant": "Sergio",
+       "points": 4
+      }
+     ]
     },
     {
      "age": 93,
      "date": "2026-01-19",
      "detail": "Gab",
-     "name": "Valentino"
+     "name": "Valentino",
+     "awards": [
+      {
+       "participant": "Gab",
+       "points": 7
+      }
+     ]
     }
    ],
    "formations": [

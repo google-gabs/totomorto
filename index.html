@@ -194,7 +194,7 @@ function render() {
   });
   const mesi=['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'];
   document.getElementById('deaths').innerHTML = s.deathLog.length
-    ? s.deathLog.map(x => { const [y,m,dd]=x.date.split('-'); return `<div class="death"><div class="date"><b>${dd}</b><span>${mesi[+m-1]} ${y}</span></div><div class="who"><b>🪦 ${x.name}</b><div>${x.age} anni</div><div>${x.detail.split('·').map(n=>n.trim()).join(', ')}</div></div><div class="score">${100-x.age}<span>punti</span></div></div>`; }).join('')
+    ? s.deathLog.map(x => { const [y,m,dd]=x.date.split('-'); return `<div class="death"><div class="date"><b>${dd}</b><span>${mesi[+m-1]} ${y}</span></div><div class="who"><b>🪦 ${x.name}</b><div>${(x.awards||[]).map(a=>`${a.participant}: ${fmt(a.points)} punti`).join('<br>')}</div></div><div class="score">${x.age}<span>anni</span></div></div>`; }).join('')
     : comingSoon();
 }
 fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => {
