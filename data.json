@@ -390,12 +390,12 @@
        "state": "active"
       },
       {
-       "badge": "U ≤50",
+       "badge": "Under",
        "name": "Mohamed Lamine Saida \"Simba La Rue\"",
        "state": "active"
       },
       {
-       "badge": "C ×2",
+       "badge": "(C)",
        "name": "Andrea Diprè",
        "state": "active"
       }
@@ -464,7 +464,7 @@
        "state": "dead"
       },
       {
-       "badge": "C ×2",
+       "badge": "(C)",
        "name": "Buzz Aldrin",
        "state": "active"
       },
@@ -498,7 +498,7 @@
        "state": "active"
       },
       {
-       "badge": "U ≤50",
+       "badge": "Under",
        "name": "John Cena",
        "state": "active"
       }
