@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Totomorto</title>
+<style>
+  body{font-family:system-ui,-apple-system,sans-serif;margin:0;background:#111;color:#eee}
+  main{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+  h1{font-size:2rem;margin:8px 0 2px}
+  h2{margin:32px 0 10px;font-size:1.25rem}
+  .sub{color:#aaa;margin:0 0 8px}
+  table{width:100%;border-collapse:collapse;background:#1c1c1c;border-radius:12px;overflow:hidden}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #2c2c2c}
+  th{color:#aaa;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em}
+  td.pts{text-align:right;font-weight:700}
+  .card{background:#1c1c1c;border-radius:12px;padding:14px 16px;margin:12px 0}
+  .card h3{margin:0 0 2px}
+  .meta{color:#aaa;font-size:.9rem;margin:0 0 10px}
+  ul{margin:6px 0;padding-left:20px}
+  li{margin:3px 0}
+  .dead{color:#888;text-decoration:line-through}
+  .badge{background:#333;border-radius:6px;padding:1px 6px;font-size:.78rem;margin-left:6px}
+  .pts-badge{color:#ffd54d;font-weight:700;margin-left:6px;text-decoration:none;display:inline-block}
+  .promoted{color:#9ccc65}
+  details{background:#1c1c1c;border-radius:12px;padding:14px 16px;margin-top:12px}
+  summary{cursor:pointer;font-weight:700}
+  footer{color:#777;font-size:.85rem;margin-top:36px}
+</style>
+</head>
+<body>
+<main>
+  <h1>🪦 Totomorto</h1>
+  <p class="sub" id="season"></p>
+  <h2>Classifica</h2>
+  <table><thead><tr><th>#</th><th>Partecipante</th><th>Squadra</th><th style="text-align:right">Punti</th></tr></thead>
+  <tbody id="standings"></tbody></table>
+  <h2>Formazioni</h2>
+  <div id="formations"></div>
+  <h2>Registro decessi</h2>
+  <div class="card"><ul id="deaths"></ul></div>
+  <h2>Palmarès</h2>
+  <div class="card"><ul id="palmares"></ul></div>
+  <details>
+    <summary>Regolamento ufficiale</summary>
+    <ul>
+      <li>Ogni squadra è composta da 11 titolari, 11 riserve e 1 allenatore. Nome e modulo sono necessari sebbene irrilevanti ai fini del punteggio.</li>
+      <li>La stagione termina allo scoccare della mezzanotte tra il 31 dicembre e il 1° gennaio. Le nuove formazioni possono essere presentate dal 1° gennaio; l'ultima data utile è stabilita di anno in anno.</li>
+      <li>La stessa persona può essere inserita da più partecipanti, senza limite.</li>
+      <li>Punti per un decesso: 100 − età effettiva al giorno della morte.</li>
+      <li>Titolari 100% dei punti, riserve 50%. Le riserve sono in ordine di ingresso: alla morte di un titolare entra la prima riserva in vita.</li>
+      <li>Capitano (C) ×2, allenatore (A) ×1,5. In ogni rosa almeno un titolare (U) di età ≤ 50 anni.</li>
+      <li>Vietati nuovi inserimenti con malattie terminali, cancro o gravi patologie; eccezione per chi era già in rosa alla rivelazione della malattia. Casi particolari decisi dall'ALTO CONCILIO DEL TOTOMORTO.</li>
+      <li>Non esistono finestre di mercato intermedie.</li>
+    </ul>
+  </details>
+  <footer id="updated"></footer>
+</main>
+<script>
+fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => {
+  document.getElementById('season').textContent = 'Stagione ' + d.season;
+  document.getElementById('standings').innerHTML = d.standings.map((s, i) =>
+    `<tr><td>${i + 1}</td><td><strong>${s.participant}</strong></td><td>${s.teamName ? s.teamName + (s.module ? ' · ' + s.module : '') : '—'}</td><td class="pts">${String(s.points).replace('.', ',')}</td></tr>`).join('');
+  const person = p => `<li class="${p.state === 'dead' ? 'dead' : p.state === 'promoted' ? 'promoted' : ''}">${p.name}${p.badge ? `<span class="badge">${p.badge}</span>` : ''}${p.state === 'promoted' ? '<span class="badge">subentrato</span>' : ''}${p.points != null ? `<span class="pts-badge">+${String(p.points).replace('.', ',')}</span>` : ''}</li>`;
+  document.getElementById('formations').innerHTML = d.formations.map(f =>
+    `<div class="card"><h3>${f.participant} — ${f.teamName}</h3><p class="meta">${f.module} · Allenatore: ${f.coach} (A ×1,5)</p><strong>Titolari</strong><ul>${f.starters.map(person).join('')}</ul><strong>Riserve</strong><ol>${f.reserves.map(person).join('')}</ol></div>`).join('') || '<p class="sub">Nessuna formazione caricata.</p>';
+  document.getElementById('deaths').innerHTML = d.deathLog.map(x =>
+    `<li>${x.date.split('-').reverse().join('/')} — ${x.name}, ${x.age} anni (${x.detail})</li>`).join('');
+  document.getElementById('palmares').innerHTML = d.palmares.map(p =>
+    `<li>🏆 ${p.year}: <strong>${p.winner}</strong></li>`).join('');
+  document.getElementById('updated').textContent = 'Aggiornato il ' + d.updatedAt.split('-').reverse().join('/') + ' · Controllo decessi quotidiano automatico';
+});
+</script>
+</body>
+</html>
