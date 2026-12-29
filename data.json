@@ -471,11 +471,15 @@
      "reserves": [
       {
        "name": "Nino Frassica",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Gino Paoli",
+       "promotedDate": "2026-03-24"
       },
       {
        "name": "Cara Delevingne",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Clint Eastwood",
+       "promotedDate": "2026-12-22"
       },
       {
        "name": "Sophia Loren",
@@ -573,7 +577,9 @@
      "reserves": [
       {
        "name": "Eyal Zamir",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Ali Khamenei",
+       "promotedDate": "2026-03-01"
       },
       {
        "name": "Rita Pavone",
@@ -624,11 +630,15 @@
      "reserves": [
       {
        "name": "Anna Fendi",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Antonino Zichichi",
+       "promotedDate": "2026-02-09"
       },
       {
        "name": "David Attenborough",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Robert Duvall",
+       "promotedDate": "2026-02-16"
       },
       {
        "name": "William Shatner",
@@ -777,7 +787,9 @@
      "reserves": [
       {
        "name": "Yoko Ono",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Wilma De Angelis",
+       "promotedDate": "2026-10-11"
       },
       {
        "name": "Fabrizio Corona",
@@ -879,7 +891,9 @@
      "reserves": [
       {
        "name": "Renzo Arbore",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Gino Paoli",
+       "promotedDate": "2026-03-24"
       },
       {
        "name": "Piero Baldini",
@@ -981,7 +995,9 @@
      "reserves": [
       {
        "name": "Marcello Dell'Utri",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Francesco Guccini",
+       "promotedDate": "2026-08-06"
       },
       {
        "name": "Camillo Ruini",
@@ -990,7 +1006,9 @@
       },
       {
        "name": "Sepp Blatter",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Corrado Augias",
+       "promotedDate": "2026-11-19"
       },
       {
        "name": "Adriano Leite Ribeiro",
@@ -1033,19 +1051,27 @@
      "reserves": [
       {
        "name": "Joe Biden",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Ali Khamenei",
+       "promotedDate": "2026-03-01"
       },
       {
        "name": "Recep Tayyip Erdoğan",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Umberto Bossi",
+       "promotedDate": "2026-03-19"
       },
       {
        "name": "Bob Dylan",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Warren Buffett",
+       "promotedDate": "2026-12-02"
       },
       {
        "name": "Eric Clapton",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Clint Eastwood",
+       "promotedDate": "2026-12-22"
       },
       {
        "name": "Adriano Galliani",
@@ -1187,7 +1213,9 @@
      "reserves": [
       {
        "name": "Akihito",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Valentino",
+       "promotedDate": "2026-01-19"
       },
       {
        "name": "Giorgio Moroder",
@@ -1625,7 +1653,9 @@
      "reserves": [
       {
        "name": "Marcello Dell'Utri",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Pippo Baudo",
+       "promotedDate": "2025-08-16"
       },
       {
        "name": "Camillo Ruini",
@@ -1928,7 +1958,9 @@
      "reserves": [
       {
        "name": "Joe Biden",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Pippo Baudo",
+       "promotedDate": "2025-08-16"
       },
       {
        "name": "Nicola Pietrangeli",
@@ -2032,20 +2064,28 @@
      "reserves": [
       {
        "name": "Akihito",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Papa Francesco",
+       "promotedDate": "2025-04-21"
       },
       {
        "name": "Lorenzo Buffon",
        "state": "dead",
-       "points": 5
+       "points": 5,
+       "promotedFor": "Arnaldo Pomodoro",
+       "promotedDate": "2025-06-23"
       },
       {
        "name": "Giovanni Rana",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Lorenzo Buffon",
+       "promotedDate": "2025-11-25"
       },
       {
        "name": "Art Garfunkel",
-       "state": "promoted"
+       "state": "promoted",
+       "promotedFor": "Nicola Pietrangeli",
+       "promotedDate": "2025-12-01"
       },
       {
        "name": "Paul Simon",
@@ -2235,7 +2275,9 @@
       },
       {
        "name": "Lino Banfi",
-       "state": "bench"
+       "state": "bench",
+       "promotedFor": "Giorgio Armani",
+       "promotedDate": "2025-09-04"
       },
       {
        "name": "Loredana Bertè",
