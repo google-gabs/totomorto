@@ -35,7 +35,8 @@
   .cols h4{margin:8px 0 6px;color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.05em}
   ul,ol{margin:0;padding-left:20px}
   li{margin:4px 0}
-  .dead{color:#7d828f;text-decoration:line-through}
+  .dead{color:#7d828f}
+  .dead .dname{text-decoration:line-through}
   .promoted{color:var(--green)}
   .badge{background:var(--card2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.75rem;margin-left:6px;white-space:nowrap}
   .pts-badge{color:var(--accent);font-weight:700;margin-left:6px}
@@ -105,7 +106,7 @@
 <script>
 let DATA = null, year = null;
 const fmt = n => String(n).replace('.', ',');
-const person = p => `<li class="${p.state === 'dead' ? 'dead' : p.state === 'promoted' ? 'promoted' : ''}">${p.name}${p.badge ? `<span class="badge">${p.badge}</span>` : ''}${p.state === 'promoted' ? '<span class="badge">subentrato</span>' : ''}${p.points != null ? `<span class="pts-badge">+${fmt(p.points)}</span>` : ''}</li>`;
+const person = p => `<li class="${p.state === 'dead' ? 'dead' : p.state === 'promoted' ? 'promoted' : ''}"><span class="${p.state === 'dead' ? 'dname' : ''}">${p.name}</span>${p.badge ? `<span class="badge">${p.badge}</span>` : ''}${p.state === 'promoted' ? '<span class="badge">subentrato</span>' : ''}${p.points != null ? `<span class="pts-badge">+${fmt(p.points)}</span>` : ''}</li>`;
 
 function initials(name){const w=name.replace(/["“”]/g,'').split(/\s+/).filter(Boolean);return (w[0][0]+(w.length>1?w[w.length-1][0]:'')).toUpperCase();}
 function pitch(f){
@@ -113,7 +114,7 @@ function pitch(f){
   const rows=[1,...parts];
   if(rows.reduce((a,b)=>a+b,0)!==f.starters.length) return `<div class="cols"><div><h4>Titolari</h4><ul>${f.starters.map(person).join('')}</ul></div></div>`;
   let i=0;
-  return `<div class="pitch">${rows.map(n=>`<div class="prow">${f.starters.slice(i,i+=n).map(p=>`<div class="player ${p.state==='dead'?'dead':''}"><div class="avatar">${initials(p.name)}</div>${p.name}${p.badge?`<span class="badge">${p.badge}</span>`:''}${p.points!=null?`<span class="pts-badge">+${fmt(p.points)}</span>`:''}</div>`).join('')}</div>`).join('')}</div>`;
+  return `<div class="pitch">${rows.map(n=>`<div class="prow">${f.starters.slice(i,i+=n).map(p=>`<div class="player ${p.state==='dead'?'dead':''}"><div class="avatar">${initials(p.name)}</div><span class="${p.state==='dead'?'dname':''}">${p.name}</span>${p.badge?`<span class="badge">${p.badge}</span>`:''}${p.points!=null?`<span class="pts-badge">+${fmt(p.points)}</span>`:''}</div>`).join('')}</div>`).join('')}</div>`;
 }
 
 const COLORS=['#ffd54d','#4fc3f7','#9ccc65','#ff8a65','#ba68c8','#4db6ac','#f06292','#aed581','#90a4ae'];
