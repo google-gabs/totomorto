@@ -169,17 +169,17 @@
      ]
     },
     {
-     "deadCount": 0,
-     "module": null,
+     "deadCount": 1,
+     "module": "4-4-2",
      "participant": "Brando",
      "points": 7,
-     "teamName": null,
+     "teamName": "TEAM GOLOIDI",
      "deaths": [
       {
        "name": "Peppino di Capri",
        "age": 86,
        "date": "2026-07-11",
-       "points": null
+       "points": 7
       }
      ]
     },
@@ -504,6 +504,107 @@
       }
      ],
      "teamName": "FALCE E MANTELLO ☭"
+    },
+    {
+     "participant": "Brando",
+     "teamName": "TEAM GOLOIDI",
+     "module": "4-4-2",
+     "coach": "Michelle Philips",
+     "starters": [
+      {
+       "name": "Mago Silvan",
+       "state": "active",
+       "badge": "(C)"
+      },
+      {
+       "name": "Johnny Dorelli",
+       "state": "active"
+      },
+      {
+       "name": "Tony Renis",
+       "state": "active"
+      },
+      {
+       "name": "Gérard Depardieu",
+       "state": "active"
+      },
+      {
+       "name": "Dario Argento",
+       "state": "active"
+      },
+      {
+       "name": "Keith Richards",
+       "state": "active"
+      },
+      {
+       "name": "Steve Gadd",
+       "state": "active"
+      },
+      {
+       "name": "Demi Lovato",
+       "state": "active",
+       "badge": "U"
+      },
+      {
+       "name": "Vasco Rossi",
+       "state": "active"
+      },
+      {
+       "name": "Bruce Springsteen",
+       "state": "active"
+      },
+      {
+       "name": "Renato Pozzetto",
+       "state": "active"
+      }
+     ],
+     "reserves": [
+      {
+       "name": "Volodymyr Zelens’kyj",
+       "state": "bench"
+      },
+      {
+       "name": "Peppino di Capri",
+       "state": "dead",
+       "points": 7
+      },
+      {
+       "name": "Hayao Miyazaki",
+       "state": "bench"
+      },
+      {
+       "name": "Anthony Joseph “Joe” Perry",
+       "state": "bench"
+      },
+      {
+       "name": "Giuseppe Sala",
+       "state": "bench"
+      },
+      {
+       "name": "Adriano Celentano",
+       "state": "bench"
+      },
+      {
+       "name": "Bugo",
+       "state": "bench"
+      },
+      {
+       "name": "Elly Schlein",
+       "state": "bench"
+      },
+      {
+       "name": "Yoko Ono",
+       "state": "bench"
+      },
+      {
+       "name": "Joe Biden",
+       "state": "bench"
+      },
+      {
+       "name": "Luiz Inacio Lula da Silva",
+       "state": "bench"
+      }
+     ]
     }
    ]
   },
