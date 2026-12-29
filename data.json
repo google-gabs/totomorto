@@ -2225,10 +2225,6 @@
       {
        "name": "Suni Williams",
        "state": "active"
-      },
-      {
-       "name": "Lino Banfi",
-       "state": "active"
       }
      ],
      "reserves": [
@@ -2236,6 +2232,10 @@
        "name": "Papa Francesco",
        "state": "dead",
        "points": 6.0
+      },
+      {
+       "name": "Lino Banfi",
+       "state": "bench"
       },
       {
        "name": "Loredana Bertè",
