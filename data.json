@@ -1341,7 +1341,7 @@
      "participant": "Gab",
      "teamName": "SOPRA LA PANCA",
      "module": "3-5-2",
-     "points": 24.5,
+     "points": 27,
      "deadCount": 4,
      "deaths": [
       {
@@ -1360,7 +1360,7 @@
        "name": "Lorenzo Buffon",
        "age": 95,
        "date": "2025-11-25",
-       "points": 2.5
+       "points": 5
       },
       {
        "name": "Nicola Pietrangeli",
@@ -1490,7 +1490,7 @@
      "awards": [
       {
        "participant": "Gab",
-       "points": 2.5
+       "points": 5
       }
      ]
     },
@@ -2037,7 +2037,7 @@
       {
        "name": "Lorenzo Buffon",
        "state": "dead",
-       "points": 2.5
+       "points": 5
       },
       {
        "name": "Giovanni Rana",
