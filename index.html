@@ -5,44 +5,64 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Totomorto</title>
 <style>
-  body{font-family:system-ui,-apple-system,sans-serif;margin:0;background:#111;color:#eee}
-  main{max-width:760px;margin:0 auto;padding:20px 16px 48px}
-  h1{font-size:2rem;margin:8px 0 2px}
-  h2{margin:32px 0 10px;font-size:1.25rem}
-  .sub{color:#aaa;margin:0 0 8px}
-  table{width:100%;border-collapse:collapse;background:#1c1c1c;border-radius:12px;overflow:hidden}
-  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #2c2c2c}
-  th{color:#aaa;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em}
-  td.pts{text-align:right;font-weight:700}
-  .card{background:#1c1c1c;border-radius:12px;padding:14px 16px;margin:12px 0}
-  .card h3{margin:0 0 2px}
-  .meta{color:#aaa;font-size:.9rem;margin:0 0 10px}
-  ul{margin:6px 0;padding-left:20px}
-  li{margin:3px 0}
-  .dead{color:#888;text-decoration:line-through}
-  .badge{background:#333;border-radius:6px;padding:1px 6px;font-size:.78rem;margin-left:6px}
-  .pts-badge{color:#ffd54d;font-weight:700;margin-left:6px;text-decoration:none;display:inline-block}
-  .promoted{color:#9ccc65}
-  details{background:#1c1c1c;border-radius:12px;padding:14px 16px;margin-top:12px}
-  summary{cursor:pointer;font-weight:700}
-  footer{color:#777;font-size:.85rem;margin-top:36px}
+  :root{--bg:#0e0f13;--card:#191b22;--card2:#21242e;--text:#f2f3f7;--muted:#9aa0ae;--accent:#ffd54d;--green:#9ccc65;--line:#2a2e3a}
+  *{box-sizing:border-box}
+  body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;background:var(--bg);color:var(--text)}
+  header{background:linear-gradient(160deg,#232633,#12131a);padding:28px 16px 18px;text-align:center;border-bottom:1px solid var(--line)}
+  header h1{margin:0;font-size:2.2rem;letter-spacing:.02em}
+  header p{margin:6px 0 0;color:var(--muted)}
+  .years{display:flex;gap:8px;justify-content:center;margin:18px 0 4px;flex-wrap:wrap}
+  .years button{background:var(--card2);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:7px 18px;font-size:1rem;cursor:pointer}
+  .years button.active{background:var(--accent);color:#111;border-color:var(--accent);font-weight:700}
+  nav{display:flex;gap:4px;justify-content:center;flex-wrap:wrap;padding:12px 8px 0}
+  nav button{background:none;border:none;color:var(--muted);font-size:1rem;padding:9px 14px;cursor:pointer;border-bottom:3px solid transparent}
+  nav button.active{color:var(--text);border-bottom-color:var(--accent);font-weight:700}
+  main{max-width:780px;margin:0 auto;padding:18px 14px 48px}
+  section{display:none}
+  section.active{display:block}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden}
+  th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}
+  tr:last-child td{border-bottom:none}
+  th{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}
+  td.pos{color:var(--muted);width:2.2em}
+  td.pts{text-align:right;font-weight:800;color:var(--accent);font-size:1.1rem}
+  .team{color:var(--muted);font-size:.9rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+  .card h3{margin:0 0 2px;font-size:1.15rem}
+  .meta{color:var(--muted);font-size:.92rem;margin:0 0 12px}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}
+  @media(max-width:560px){.cols{grid-template-columns:1fr}}
+  .cols h4{margin:8px 0 6px;color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.05em}
+  ul,ol{margin:0;padding-left:20px}
+  li{margin:4px 0}
+  .dead{color:#7d828f;text-decoration:line-through}
+  .promoted{color:var(--green)}
+  .badge{background:var(--card2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.75rem;margin-left:6px;white-space:nowrap}
+  .pts-badge{color:var(--accent);font-weight:700;margin-left:6px}
+  .empty{color:var(--muted);text-align:center;padding:36px 10px}
+  footer{color:#6b707c;font-size:.85rem;text-align:center;margin-top:30px}
 </style>
 </head>
 <body>
-<main>
+<header>
   <h1>🪦 Totomorto</h1>
-  <p class="sub" id="season"></p>
-  <h2>Classifica</h2>
-  <table><thead><tr><th>#</th><th>Partecipante</th><th>Squadra</th><th style="text-align:right">Punti</th></tr></thead>
-  <tbody id="standings"></tbody></table>
-  <h2>Formazioni</h2>
-  <div id="formations"></div>
-  <h2>Registro decessi</h2>
-  <div class="card"><ul id="deaths"></ul></div>
-  <h2>Palmarès</h2>
-  <div class="card"><ul id="palmares"></ul></div>
-  <details>
-    <summary>Regolamento ufficiale</summary>
+  <p>Il fantamorto degli amici · 100 − età alla morte</p>
+  <div class="years" id="years"></div>
+</header>
+<nav id="tabs">
+  <button data-tab="classifica" class="active">Classifica</button>
+  <button data-tab="squadre">Squadre</button>
+  <button data-tab="decessi">Decessi</button>
+  <button data-tab="palmares">Palmarès</button>
+  <button data-tab="regolamento">Regolamento</button>
+</nav>
+<main>
+  <section id="tab-classifica" class="active"><div id="standings"></div></section>
+  <section id="tab-squadre"><div id="formations"></div></section>
+  <section id="tab-decessi"><div id="deaths"></div></section>
+  <section id="tab-palmares"><div id="palmares"></div></section>
+  <section id="tab-regolamento">
+    <div class="card"><h3>Regolamento ufficiale</h3>
     <ul>
       <li>Ogni squadra è composta da 11 titolari, 11 riserve e 1 allenatore. Nome e modulo sono necessari sebbene irrilevanti ai fini del punteggio.</li>
       <li>La stagione termina allo scoccare della mezzanotte tra il 31 dicembre e il 1° gennaio. Le nuove formazioni possono essere presentate dal 1° gennaio; l'ultima data utile è stabilita di anno in anno.</li>
@@ -52,23 +72,43 @@
       <li>Capitano (C) ×2, allenatore (A) ×1,5. In ogni rosa almeno un titolare (U) di età ≤ 50 anni.</li>
       <li>Vietati nuovi inserimenti con malattie terminali, cancro o gravi patologie; eccezione per chi era già in rosa alla rivelazione della malattia. Casi particolari decisi dall'ALTO CONCILIO DEL TOTOMORTO.</li>
       <li>Non esistono finestre di mercato intermedie.</li>
-    </ul>
-  </details>
+    </ul></div>
+  </section>
   <footer id="updated"></footer>
 </main>
 <script>
+let DATA = null, year = null;
+const fmt = n => String(n).replace('.', ',');
+const person = p => `<li class="${p.state === 'dead' ? 'dead' : p.state === 'promoted' ? 'promoted' : ''}">${p.name}${p.badge ? `<span class="badge">${p.badge}</span>` : ''}${p.state === 'promoted' ? '<span class="badge">subentrato</span>' : ''}${p.points != null ? `<span class="pts-badge">+${fmt(p.points)}</span>` : ''}</li>`;
+function render() {
+  const s = DATA.seasons[year] || {standings: [], deathLog: [], formations: []};
+  document.querySelectorAll('#years button').forEach(b => b.classList.toggle('active', b.dataset.year === year));
+  document.getElementById('standings').innerHTML = s.standings.length
+    ? `<table><thead><tr><th>#</th><th>Partecipante</th><th style="text-align:right">Punti</th></tr></thead><tbody>${
+        s.standings.map((x, i) => `<tr><td class="pos">${i + 1}</td><td><strong>${x.participant}</strong>${x.teamName ? `<div class="team">${x.teamName}${x.module ? ' · ' + x.module : ''}</div>` : ''}</td><td class="pts">${fmt(x.points)}</td></tr>`).join('')
+      }</tbody></table>`
+    : `<p class="empty">Stagione ${year}: formazioni in arrivo dal 1° gennaio. 🪦</p>`;
+  document.getElementById('formations').innerHTML = s.formations.length
+    ? s.formations.map(f => `<div class="card"><h3>${f.participant} — ${f.teamName}</h3><p class="meta">${f.module} · Allenatore: ${f.coach} (A ×1,5)</p><div class="cols"><div><h4>Titolari</h4><ul>${f.starters.map(person).join('')}</ul></div><div><h4>Riserve</h4><ol>${f.reserves.map(person).join('')}</ol></div></div></div>`).join('')
+    : `<p class="empty">Nessuna squadra caricata per il ${year}.</p>`;
+  document.getElementById('deaths').innerHTML = s.deathLog.length
+    ? `<div class="card"><ul>${s.deathLog.map(x => `<li>${x.date.split('-').reverse().join('/')} — <strong>${x.name}</strong>, ${x.age} anni <span class="team">(${x.detail})</span></li>`).join('')}</ul></div>`
+    : `<p class="empty">Nessun decesso registrato nel ${year}. Per ora. 🪦</p>`;
+}
 fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => {
-  document.getElementById('season').textContent = 'Stagione ' + d.season;
-  document.getElementById('standings').innerHTML = d.standings.map((s, i) =>
-    `<tr><td>${i + 1}</td><td><strong>${s.participant}</strong></td><td>${s.teamName ? s.teamName + (s.module ? ' · ' + s.module : '') : '—'}</td><td class="pts">${String(s.points).replace('.', ',')}</td></tr>`).join('');
-  const person = p => `<li class="${p.state === 'dead' ? 'dead' : p.state === 'promoted' ? 'promoted' : ''}">${p.name}${p.badge ? `<span class="badge">${p.badge}</span>` : ''}${p.state === 'promoted' ? '<span class="badge">subentrato</span>' : ''}${p.points != null ? `<span class="pts-badge">+${String(p.points).replace('.', ',')}</span>` : ''}</li>`;
-  document.getElementById('formations').innerHTML = d.formations.map(f =>
-    `<div class="card"><h3>${f.participant} — ${f.teamName}</h3><p class="meta">${f.module} · Allenatore: ${f.coach} (A ×1,5)</p><strong>Titolari</strong><ul>${f.starters.map(person).join('')}</ul><strong>Riserve</strong><ol>${f.reserves.map(person).join('')}</ol></div>`).join('') || '<p class="sub">Nessuna formazione caricata.</p>';
-  document.getElementById('deaths').innerHTML = d.deathLog.map(x =>
-    `<li>${x.date.split('-').reverse().join('/')} — ${x.name}, ${x.age} anni (${x.detail})</li>`).join('');
-  document.getElementById('palmares').innerHTML = d.palmares.map(p =>
-    `<li>🏆 ${p.year}: <strong>${p.winner}</strong></li>`).join('');
+  DATA = d;
+  const years = Object.keys(d.seasons).sort();
+  const current = String(new Date().getFullYear());
+  year = years.includes(current) ? current : years[years.length - 1];
+  document.getElementById('years').innerHTML = years.map(y => `<button data-year="${y}">${y}</button>`).join('');
+  document.querySelectorAll('#years button').forEach(b => b.onclick = () => { year = b.dataset.year; render(); });
+  document.getElementById('palmares').innerHTML = `<div class="card"><ul>${d.palmares.map(p => `<li>🏆 ${p.year}: <strong>${p.winner}</strong></li>`).join('')}</ul></div>`;
   document.getElementById('updated').textContent = 'Aggiornato il ' + d.updatedAt.split('-').reverse().join('/') + ' · Controllo decessi quotidiano automatico';
+  render();
+});
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('active', x === b));
+  document.querySelectorAll('main section').forEach(x => x.classList.toggle('active', x.id === 'tab-' + b.dataset.tab));
 });
 </script>
 </body>

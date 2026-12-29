@@ -1,1 +1,412 @@
-{"deathLog":[{"age":96,"date":"2026-12-22","detail":"Thomas · Koj","name":"Clint Eastwood"},{"age":96,"date":"2026-12-02","detail":"Thomas","name":"Warren Buffett"},{"age":93,"date":"2026-12-01","detail":"Koj","name":"Michael Caine"},{"age":91,"date":"2026-11-19","detail":"Tullo","name":"Corrado Augias"},{"age":96,"date":"2026-10-11","detail":"Marco","name":"Wilma De Angelis"},{"age":80,"date":"2026-08-25","detail":"Gab","name":"Dolly Parton"},{"age":86,"date":"2026-08-06","detail":"Tullo","name":"Francesco Guccini"},{"age":86,"date":"2026-07-11","detail":"Brando","name":"Peppino di Capri"},{"age":95,"date":"2026-06-16","detail":"Tullo","name":"Camillo Ruini"},{"age":91,"date":"2026-03-24","detail":"Koj · Serena","name":"Gino Paoli"},{"age":84,"date":"2026-03-19","detail":"Thomas · Sergio","name":"Umberto Bossi"},{"age":86,"date":"2026-03-01","detail":"Filo · Thomas","name":"Ali Khamenei"},{"age":95,"date":"2026-02-16","detail":"Sergio · Marco","name":"Robert Duvall"},{"age":96,"date":"2026-02-09","detail":"Sergio","name":"Antonino Zichichi"},{"age":93,"date":"2026-01-19","detail":"Gab","name":"Valentino"}],"formations":[{"coach":"Sir Alex Ferguson","module":"3-5-2","participant":"Thomas","reserves":[{"name":"Joe Biden","state":"promoted"},{"name":"Recep Tayyip Erdoğan","state":"promoted"},{"name":"Bob Dylan","state":"promoted"},{"name":"Eric Clapton","state":"promoted"},{"name":"Adriano Galliani","state":"bench"},{"name":"Nick Mason","state":"bench"},{"name":"Loredana Bertè","state":"bench"},{"name":"Ahmad al-Shara' \"Al-Jolani\"","state":"bench"},{"name":"Ronaldo il fenomeno","state":"bench"},{"name":"Paul McCartney","state":"bench"},{"name":"Bola Ahmed Adekunle Tinubu","state":"bench"}],"starters":[{"name":"Ali Khamenei","points":14,"state":"dead"},{"name":"Umberto Bossi","points":16,"state":"dead"},{"name":"Lele Mora","state":"active"},{"name":"Carlo Rubbia","state":"active"},{"name":"Warren Buffett","points":4,"state":"dead"},{"name":"Clint Eastwood","points":4,"state":"dead"},{"name":"Beatrice di Oranje-Nassau","state":"active"},{"name":"Joan Baez","state":"active"},{"name":"Anthony Hopkins","state":"active"},{"badge":"U ≤50","name":"Mohamed Lamine Saida \"Simba La Rue\"","state":"active"},{"badge":"C ×2","name":"Andrea Diprè","state":"active"}],"teamName":"LEGA - Liberi e Goliardici Attempati"},{"coach":"Jackie Stewart","module":"4-4-2","participant":"Sergio","reserves":[{"name":"Anna Fendi","state":"promoted"},{"name":"David Attenborough","state":"promoted"},{"name":"William Shatner","state":"bench"},{"name":"Renato Pozzetto","state":"bench"},{"name":"Umberto Bossi","points":8,"state":"dead"},{"name":"Achille Costacurta","state":"bench"},{"name":"Adriano Celentano","state":"bench"},{"name":"Massimo Boldi","state":"bench"},{"name":"Yoko Ono","state":"bench"},{"name":"Bill Cosby","state":"bench"},{"name":"Patty Bravo","state":"bench"}],"starters":[{"name":"Lino Banfi","state":"active"},{"name":"Antonino Zichichi","points":4,"state":"dead"},{"badge":"C ×2","name":"Buzz Aldrin","state":"active"},{"name":"Lamberto Dini","state":"active"},{"name":"Sophia Loren","state":"active"},{"name":"Alan Alda","state":"active"},{"name":"Giovanni Trapattoni","state":"active"},{"name":"Carol Burnett","state":"active"},{"name":"Robert Duvall","points":5,"state":"dead"},{"name":"Mina","state":"active"},{"badge":"U ≤50","name":"John Cena","state":"active"}],"teamName":"FALCE E MANTELLO ☭"}],"palmares":[{"winner":"Gab","year":2025},{"winner":"Ale","year":2024},{"winner":"Bellu","year":2023},{"winner":"Gab","year":2022},{"winner":"Marcofort","year":2021},{"winner":"Filo e Marcofort","year":2020},{"winner":"Marcofort","year":2019},{"winner":"Tullo","year":2018}],"season":2026,"standings":[{"deadCount":4,"module":"3-5-2","participant":"Thomas","points":38,"teamName":"LEGA - Liberi e Goliardici Attempati"},{"deadCount":0,"module":null,"participant":"Tullo","points":25.5,"teamName":null},{"deadCount":0,"module":null,"participant":"Gab","points":17,"teamName":null},{"deadCount":3,"module":"4-4-2","participant":"Sergio","points":17,"teamName":"FALCE E MANTELLO ☭"},{"deadCount":0,"module":null,"participant":"Koj","points":16.5,"teamName":null},{"deadCount":0,"module":null,"participant":"Filo","points":14,"teamName":null},{"deadCount":0,"module":null,"participant":"Serena","points":9,"teamName":null},{"deadCount":0,"module":null,"participant":"Brando","points":7,"teamName":null},{"deadCount":0,"module":null,"participant":"Marco","points":6.5,"teamName":null}],"updatedAt":"2026-12-29"}
+{
+ "updatedAt": "2026-12-29",
+ "seasons": {
+  "2026": {
+   "standings": [
+    {
+     "deadCount": 4,
+     "module": "3-5-2",
+     "participant": "Thomas",
+     "points": 38,
+     "teamName": "LEGA - Liberi e Goliardici Attempati"
+    },
+    {
+     "deadCount": 0,
+     "module": null,
+     "participant": "Tullo",
+     "points": 25.5,
+     "teamName": null
+    },
+    {
+     "deadCount": 0,
+     "module": null,
+     "participant": "Gab",
+     "points": 17,
+     "teamName": null
+    },
+    {
+     "deadCount": 3,
+     "module": "4-4-2",
+     "participant": "Sergio",
+     "points": 17,
+     "teamName": "FALCE E MANTELLO ☭"
+    },
+    {
+     "deadCount": 0,
+     "module": null,
+     "participant": "Koj",
+     "points": 16.5,
+     "teamName": null
+    },
+    {
+     "deadCount": 0,
+     "module": null,
+     "participant": "Filo",
+     "points": 14,
+     "teamName": null
+    },
+    {
+     "deadCount": 0,
+     "module": null,
+     "participant": "Serena",
+     "points": 9,
+     "teamName": null
+    },
+    {
+     "deadCount": 0,
+     "module": null,
+     "participant": "Brando",
+     "points": 7,
+     "teamName": null
+    },
+    {
+     "deadCount": 0,
+     "module": null,
+     "participant": "Marco",
+     "points": 6.5,
+     "teamName": null
+    }
+   ],
+   "deathLog": [
+    {
+     "age": 96,
+     "date": "2026-12-22",
+     "detail": "Thomas · Koj",
+     "name": "Clint Eastwood"
+    },
+    {
+     "age": 96,
+     "date": "2026-12-02",
+     "detail": "Thomas",
+     "name": "Warren Buffett"
+    },
+    {
+     "age": 93,
+     "date": "2026-12-01",
+     "detail": "Koj",
+     "name": "Michael Caine"
+    },
+    {
+     "age": 91,
+     "date": "2026-11-19",
+     "detail": "Tullo",
+     "name": "Corrado Augias"
+    },
+    {
+     "age": 96,
+     "date": "2026-10-11",
+     "detail": "Marco",
+     "name": "Wilma De Angelis"
+    },
+    {
+     "age": 80,
+     "date": "2026-08-25",
+     "detail": "Gab",
+     "name": "Dolly Parton"
+    },
+    {
+     "age": 86,
+     "date": "2026-08-06",
+     "detail": "Tullo",
+     "name": "Francesco Guccini"
+    },
+    {
+     "age": 86,
+     "date": "2026-07-11",
+     "detail": "Brando",
+     "name": "Peppino di Capri"
+    },
+    {
+     "age": 95,
+     "date": "2026-06-16",
+     "detail": "Tullo",
+     "name": "Camillo Ruini"
+    },
+    {
+     "age": 91,
+     "date": "2026-03-24",
+     "detail": "Koj · Serena",
+     "name": "Gino Paoli"
+    },
+    {
+     "age": 84,
+     "date": "2026-03-19",
+     "detail": "Thomas · Sergio",
+     "name": "Umberto Bossi"
+    },
+    {
+     "age": 86,
+     "date": "2026-03-01",
+     "detail": "Filo · Thomas",
+     "name": "Ali Khamenei"
+    },
+    {
+     "age": 95,
+     "date": "2026-02-16",
+     "detail": "Sergio · Marco",
+     "name": "Robert Duvall"
+    },
+    {
+     "age": 96,
+     "date": "2026-02-09",
+     "detail": "Sergio",
+     "name": "Antonino Zichichi"
+    },
+    {
+     "age": 93,
+     "date": "2026-01-19",
+     "detail": "Gab",
+     "name": "Valentino"
+    }
+   ],
+   "formations": [
+    {
+     "coach": "Sir Alex Ferguson",
+     "module": "3-5-2",
+     "participant": "Thomas",
+     "reserves": [
+      {
+       "name": "Joe Biden",
+       "state": "promoted"
+      },
+      {
+       "name": "Recep Tayyip Erdoğan",
+       "state": "promoted"
+      },
+      {
+       "name": "Bob Dylan",
+       "state": "promoted"
+      },
+      {
+       "name": "Eric Clapton",
+       "state": "promoted"
+      },
+      {
+       "name": "Adriano Galliani",
+       "state": "bench"
+      },
+      {
+       "name": "Nick Mason",
+       "state": "bench"
+      },
+      {
+       "name": "Loredana Bertè",
+       "state": "bench"
+      },
+      {
+       "name": "Ahmad al-Shara' \"Al-Jolani\"",
+       "state": "bench"
+      },
+      {
+       "name": "Ronaldo il fenomeno",
+       "state": "bench"
+      },
+      {
+       "name": "Paul McCartney",
+       "state": "bench"
+      },
+      {
+       "name": "Bola Ahmed Adekunle Tinubu",
+       "state": "bench"
+      }
+     ],
+     "starters": [
+      {
+       "name": "Ali Khamenei",
+       "points": 14,
+       "state": "dead"
+      },
+      {
+       "name": "Umberto Bossi",
+       "points": 16,
+       "state": "dead"
+      },
+      {
+       "name": "Lele Mora",
+       "state": "active"
+      },
+      {
+       "name": "Carlo Rubbia",
+       "state": "active"
+      },
+      {
+       "name": "Warren Buffett",
+       "points": 4,
+       "state": "dead"
+      },
+      {
+       "name": "Clint Eastwood",
+       "points": 4,
+       "state": "dead"
+      },
+      {
+       "name": "Beatrice di Oranje-Nassau",
+       "state": "active"
+      },
+      {
+       "name": "Joan Baez",
+       "state": "active"
+      },
+      {
+       "name": "Anthony Hopkins",
+       "state": "active"
+      },
+      {
+       "badge": "U ≤50",
+       "name": "Mohamed Lamine Saida \"Simba La Rue\"",
+       "state": "active"
+      },
+      {
+       "badge": "C ×2",
+       "name": "Andrea Diprè",
+       "state": "active"
+      }
+     ],
+     "teamName": "LEGA - Liberi e Goliardici Attempati"
+    },
+    {
+     "coach": "Jackie Stewart",
+     "module": "4-4-2",
+     "participant": "Sergio",
+     "reserves": [
+      {
+       "name": "Anna Fendi",
+       "state": "promoted"
+      },
+      {
+       "name": "David Attenborough",
+       "state": "promoted"
+      },
+      {
+       "name": "William Shatner",
+       "state": "bench"
+      },
+      {
+       "name": "Renato Pozzetto",
+       "state": "bench"
+      },
+      {
+       "name": "Umberto Bossi",
+       "points": 8,
+       "state": "dead"
+      },
+      {
+       "name": "Achille Costacurta",
+       "state": "bench"
+      },
+      {
+       "name": "Adriano Celentano",
+       "state": "bench"
+      },
+      {
+       "name": "Massimo Boldi",
+       "state": "bench"
+      },
+      {
+       "name": "Yoko Ono",
+       "state": "bench"
+      },
+      {
+       "name": "Bill Cosby",
+       "state": "bench"
+      },
+      {
+       "name": "Patty Bravo",
+       "state": "bench"
+      }
+     ],
+     "starters": [
+      {
+       "name": "Lino Banfi",
+       "state": "active"
+      },
+      {
+       "name": "Antonino Zichichi",
+       "points": 4,
+       "state": "dead"
+      },
+      {
+       "badge": "C ×2",
+       "name": "Buzz Aldrin",
+       "state": "active"
+      },
+      {
+       "name": "Lamberto Dini",
+       "state": "active"
+      },
+      {
+       "name": "Sophia Loren",
+       "state": "active"
+      },
+      {
+       "name": "Alan Alda",
+       "state": "active"
+      },
+      {
+       "name": "Giovanni Trapattoni",
+       "state": "active"
+      },
+      {
+       "name": "Carol Burnett",
+       "state": "active"
+      },
+      {
+       "name": "Robert Duvall",
+       "points": 5,
+       "state": "dead"
+      },
+      {
+       "name": "Mina",
+       "state": "active"
+      },
+      {
+       "badge": "U ≤50",
+       "name": "John Cena",
+       "state": "active"
+      }
+     ],
+     "teamName": "FALCE E MANTELLO ☭"
+    }
+   ]
+  },
+  "2027": {
+   "standings": [],
+   "deathLog": [],
+   "formations": []
+  }
+ },
+ "palmares": [
+  {
+   "winner": "Gab",
+   "year": 2025
+  },
+  {
+   "winner": "Ale",
+   "year": 2024
+  },
+  {
+   "winner": "Bellu",
+   "year": 2023
+  },
+  {
+   "winner": "Gab",
+   "year": 2022
+  },
+  {
+   "winner": "Marcofort",
+   "year": 2021
+  },
+  {
+   "winner": "Filo e Marcofort",
+   "year": 2020
+  },
+  {
+   "winner": "Marcofort",
+   "year": 2019
+  },
+  {
+   "winner": "Tullo",
+   "year": 2018
+  }
+ ]
+}
