@@ -85,9 +85,13 @@ function render() {
   document.querySelectorAll('#years button').forEach(b => b.classList.toggle('active', b.dataset.year === year));
   document.getElementById('standings').innerHTML = s.standings.length
     ? `<table><thead><tr><th>#</th><th>Partecipante</th><th style="text-align:right">Punti</th></tr></thead><tbody>${
-        s.standings.map((x, i) => `<tr><td class="pos">${i + 1}</td><td><strong>${x.participant}</strong>${x.teamName ? `<div class="team">${x.teamName}${x.module ? ' · ' + x.module : ''}</div>` : ''}</td><td class="pts">${fmt(x.points)}</td></tr>`).join('')
-      }</tbody></table>`
+        s.standings.map((x, i) => `<tr class="row" data-i="${i}" style="cursor:pointer"><td class="pos">${i + 1}</td><td><div><strong>${x.participant}</strong></div>${x.teamName ? `<div class="team">${x.teamName}</div>` : ''}${x.module ? `<div class="team">${x.module}</div>` : ''}</td><td class="pts">${fmt(x.points)}</td></tr><tr class="detail" id="detail-${i}" style="display:none"><td></td><td colspan="2">${x.deaths && x.deaths.length ? `<ul>${x.deaths.map(d => `<li>🪦 ${d.name}, ${d.age} anni <span class="team">(${d.date.split('-').reverse().join('/')})</span>${d.points != null ? `<span class="pts-badge">+${fmt(d.points)}</span>` : ''}</li>`).join('')}</ul>` : '<span class="team">Nessun morto finora.</span>'}</td></tr>`).join('')
+      }</tbody></table><p class="team" style="text-align:center;margin-top:10px">Tocca una riga per vedere i suoi morti</p>`
     : `<p class="empty">Stagione ${year}: formazioni in arrivo dal 1° gennaio. 🪦</p>`;
+  document.querySelectorAll('#standings tr.row').forEach(r => r.onclick = () => {
+    const d = document.getElementById('detail-' + r.dataset.i);
+    d.style.display = d.style.display === 'none' ? '' : 'none';
+  });
   document.getElementById('formations').innerHTML = s.formations.length
     ? s.formations.map(f => `<div class="card"><h3>${f.participant} — ${f.teamName}</h3><p class="meta">${f.module} · Allenatore: ${f.coach} (A ×1,5)</p><div class="cols"><div><h4>Titolari</h4><ul>${f.starters.map(person).join('')}</ul></div><div><h4>Riserve</h4><ol>${f.reserves.map(person).join('')}</ol></div></div></div>`).join('')
     : `<p class="empty">Nessuna squadra caricata per il ${year}.</p>`;

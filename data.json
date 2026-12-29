@@ -8,63 +8,201 @@
      "module": "3-5-2",
      "participant": "Thomas",
      "points": 38,
-     "teamName": "LEGA - Liberi e Goliardici Attempati"
+     "teamName": "LEGA - Liberi e Goliardici Attempati",
+     "deaths": [
+      {
+       "name": "Clint Eastwood",
+       "age": 96,
+       "date": "2026-12-22",
+       "points": 4
+      },
+      {
+       "name": "Warren Buffett",
+       "age": 96,
+       "date": "2026-12-02",
+       "points": 4
+      },
+      {
+       "name": "Umberto Bossi",
+       "age": 84,
+       "date": "2026-03-19",
+       "points": 16
+      },
+      {
+       "name": "Ali Khamenei",
+       "age": 86,
+       "date": "2026-03-01",
+       "points": 14
+      }
+     ]
     },
     {
      "deadCount": 0,
      "module": null,
      "participant": "Tullo",
      "points": 25.5,
-     "teamName": null
+     "teamName": null,
+     "deaths": [
+      {
+       "name": "Corrado Augias",
+       "age": 91,
+       "date": "2026-11-19",
+       "points": null
+      },
+      {
+       "name": "Francesco Guccini",
+       "age": 86,
+       "date": "2026-08-06",
+       "points": null
+      },
+      {
+       "name": "Camillo Ruini",
+       "age": 95,
+       "date": "2026-06-16",
+       "points": null
+      }
+     ]
     },
     {
      "deadCount": 0,
      "module": null,
      "participant": "Gab",
      "points": 17,
-     "teamName": null
+     "teamName": null,
+     "deaths": [
+      {
+       "name": "Dolly Parton",
+       "age": 80,
+       "date": "2026-08-25",
+       "points": null
+      },
+      {
+       "name": "Valentino",
+       "age": 93,
+       "date": "2026-01-19",
+       "points": null
+      }
+     ]
     },
     {
      "deadCount": 3,
      "module": "4-4-2",
      "participant": "Sergio",
      "points": 17,
-     "teamName": "FALCE E MANTELLO ☭"
+     "teamName": "FALCE E MANTELLO ☭",
+     "deaths": [
+      {
+       "name": "Umberto Bossi",
+       "age": 84,
+       "date": "2026-03-19",
+       "points": 8
+      },
+      {
+       "name": "Robert Duvall",
+       "age": 95,
+       "date": "2026-02-16",
+       "points": 5
+      },
+      {
+       "name": "Antonino Zichichi",
+       "age": 96,
+       "date": "2026-02-09",
+       "points": 4
+      }
+     ]
     },
     {
      "deadCount": 0,
      "module": null,
      "participant": "Koj",
      "points": 16.5,
-     "teamName": null
+     "teamName": null,
+     "deaths": [
+      {
+       "name": "Clint Eastwood",
+       "age": 96,
+       "date": "2026-12-22",
+       "points": null
+      },
+      {
+       "name": "Michael Caine",
+       "age": 93,
+       "date": "2026-12-01",
+       "points": null
+      },
+      {
+       "name": "Gino Paoli",
+       "age": 91,
+       "date": "2026-03-24",
+       "points": null
+      }
+     ]
     },
     {
      "deadCount": 0,
      "module": null,
      "participant": "Filo",
      "points": 14,
-     "teamName": null
+     "teamName": null,
+     "deaths": [
+      {
+       "name": "Ali Khamenei",
+       "age": 86,
+       "date": "2026-03-01",
+       "points": null
+      }
+     ]
     },
     {
      "deadCount": 0,
      "module": null,
      "participant": "Serena",
      "points": 9,
-     "teamName": null
+     "teamName": null,
+     "deaths": [
+      {
+       "name": "Gino Paoli",
+       "age": 91,
+       "date": "2026-03-24",
+       "points": null
+      }
+     ]
     },
     {
      "deadCount": 0,
      "module": null,
      "participant": "Brando",
      "points": 7,
-     "teamName": null
+     "teamName": null,
+     "deaths": [
+      {
+       "name": "Peppino di Capri",
+       "age": 86,
+       "date": "2026-07-11",
+       "points": null
+      }
+     ]
     },
     {
      "deadCount": 0,
      "module": null,
      "participant": "Marco",
      "points": 6.5,
-     "teamName": null
+     "teamName": null,
+     "deaths": [
+      {
+       "name": "Wilma De Angelis",
+       "age": 96,
+       "date": "2026-10-11",
+       "points": null
+      },
+      {
+       "name": "Robert Duvall",
+       "age": 95,
+       "date": "2026-02-16",
+       "points": null
+      }
+     ]
     }
    ],
    "deathLog": [
