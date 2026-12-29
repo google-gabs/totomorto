@@ -299,125 +299,30 @@
    ],
    "formations": [
     {
-     "coach": "Sir Alex Ferguson",
-     "module": "3-5-2",
-     "participant": "Thomas",
-     "reserves": [
-      {
-       "name": "Joe Biden",
-       "state": "promoted"
-      },
-      {
-       "name": "Recep Tayyip Erdoğan",
-       "state": "promoted"
-      },
-      {
-       "name": "Bob Dylan",
-       "state": "promoted"
-      },
-      {
-       "name": "Eric Clapton",
-       "state": "promoted"
-      },
-      {
-       "name": "Adriano Galliani",
-       "state": "bench"
-      },
-      {
-       "name": "Nick Mason",
-       "state": "bench"
-      },
-      {
-       "name": "Loredana Bertè",
-       "state": "bench"
-      },
-      {
-       "name": "Ahmad al-Shara' \"Al-Jolani\"",
-       "state": "bench"
-      },
-      {
-       "name": "Ronaldo il fenomeno",
-       "state": "bench"
-      },
-      {
-       "name": "Paul McCartney",
-       "state": "bench"
-      },
-      {
-       "name": "Bola Ahmed Adekunle Tinubu",
-       "state": "bench"
-      }
-     ],
+     "participant": "Koj",
+     "teamName": "BOIA CHI MOLLA",
+     "module": "4-4-2",
+     "coach": "Alex Ferguson",
      "starters": [
       {
-       "name": "Ali Khamenei",
-       "points": 14,
-       "state": "dead"
-      },
-      {
-       "name": "Umberto Bossi",
-       "points": 16,
-       "state": "dead"
-      },
-      {
-       "name": "Lele Mora",
-       "state": "active"
-      },
-      {
-       "name": "Carlo Rubbia",
-       "state": "active"
-      },
-      {
-       "name": "Warren Buffett",
-       "points": 4,
-       "state": "dead"
-      },
-      {
-       "name": "Clint Eastwood",
-       "points": 4,
-       "state": "dead"
-      },
-      {
-       "name": "Beatrice di Oranje-Nassau",
-       "state": "active"
-      },
-      {
-       "name": "Joan Baez",
-       "state": "active"
-      },
-      {
-       "name": "Anthony Hopkins",
-       "state": "active"
-      },
-      {
-       "badge": "U",
-       "name": "Mohamed Lamine Saida \"Simba La Rue\"",
-       "state": "active"
-      },
-      {
-       "badge": "(C)",
        "name": "Andrea Diprè",
-       "state": "active"
-      }
-     ],
-     "teamName": "LEGA - Liberi e Goliardici Attempati"
-    },
-    {
-     "participant": "Tullo",
-     "teamName": "L'ARIA CHE STIRA",
-     "module": "3-4-3",
-     "coach": "Zdenek Zeman",
-     "starters": [
-      {
-       "name": "Harvey Weinstein",
        "state": "starter"
       },
       {
-       "name": "Edward duca di Kent",
+       "name": "Robert De Niro",
        "state": "starter"
       },
       {
-       "name": "Andrea Diprè",
+       "name": "Gino Paoli",
+       "state": "dead",
+       "points": 9
+      },
+      {
+       "name": "Giovanni Rana",
+       "state": "starter"
+      },
+      {
+       "name": "Donatella Versace",
        "state": "starter"
       },
       {
@@ -425,185 +330,175 @@
        "state": "starter"
       },
       {
-       "name": "Vittorio Feltri",
+       "name": "Lino Banfi",
        "state": "starter"
       },
       {
-       "name": "Bill Cosby",
+       "name": "Clint Eastwood",
+       "state": "dead",
+       "points": 4
+      },
+      {
+       "name": "Madonna",
+       "state": "starter"
+      },
+      {
+       "name": "Terence Hill",
        "state": "starter",
        "badge": "(C)"
       },
       {
-       "name": "Nicola Di Bari",
-       "state": "starter"
-      },
-      {
-       "name": "6ix9ine",
+       "name": "Lapo Elkann",
        "state": "starter",
-       "badge": "U"
-      },
-      {
-       "name": "Luciano Benetton",
-       "state": "starter"
-      },
-      {
-       "name": "Francesco Guccini",
-       "state": "dead",
-       "points": 14
-      },
-      {
-       "name": "Corrado Augias",
-       "state": "dead",
-       "points": 9
+       "badge": "(U)"
       }
      ],
      "reserves": [
       {
-       "name": "Marcello Dell'Utri",
+       "name": "Nino Frassica",
        "state": "promoted"
       },
       {
-       "name": "Camillo Ruini",
+       "name": "Cara Delevingne",
+       "state": "promoted"
+      },
+      {
+       "name": "Sophia Loren",
+       "state": "bench"
+      },
+      {
+       "name": "Dan Peterson",
+       "state": "bench"
+      },
+      {
+       "name": "Luciano Benetton",
+       "state": "bench"
+      },
+      {
+       "name": "Donatella Rettore",
+       "state": "bench"
+      },
+      {
+       "name": "Jake Lloyd",
+       "state": "bench"
+      },
+      {
+       "name": "Bill Cosby",
+       "state": "bench"
+      },
+      {
+       "name": "Michael Douglas",
+       "state": "bench"
+      },
+      {
+       "name": "Michael Caine",
        "state": "dead",
-       "points": 2.5
+       "points": 3.5
       },
       {
-       "name": "Sepp Blatter",
-       "state": "promoted"
-      },
-      {
-       "name": "Adriano Leite Ribeiro",
-       "state": "bench"
-      },
-      {
-       "name": "Adriano Celentano",
-       "state": "bench"
-      },
-      {
-       "name": "Romano Prodi",
-       "state": "bench"
-      },
-      {
-       "name": "Dario Argento",
-       "state": "bench"
-      },
-      {
-       "name": "Yoko Ono",
-       "state": "bench"
-      },
-      {
-       "name": "Roberto Boninsegna",
-       "state": "bench"
-      },
-      {
-       "name": "Art Garfunkel",
-       "state": "bench"
-      },
-      {
-       "name": "Paolo Conte",
+       "name": "Camilla Parker Bowles",
        "state": "bench"
       }
      ]
     },
     {
-     "participant": "Gab",
-     "teamName": "SOPRA LA PANCA",
-     "module": "3-5-2",
-     "coach": "Dan Peterson",
+     "participant": "Filo",
+     "teamName": "CCCP (Col Cazzo Che Perisco)",
+     "module": "3-4-2-1",
+     "coach": "Fedele Confalonieri",
      "starters": [
       {
-       "name": "Giuliano Ferrara",
-       "state": "starter"
-      },
-      {
-       "name": "Liliana Segre",
-       "state": "starter"
-      },
-      {
-       "name": "Mina",
-       "state": "starter"
-      },
-      {
-       "name": "Achille Occhetto",
-       "state": "starter"
-      },
-      {
-       "name": "Willie Nelson",
-       "state": "starter"
-      },
-      {
-       "name": "Valentino",
-       "state": "dead",
-       "points": 7
-      },
-      {
-       "name": "Sofia Goggia",
+       "name": "Ibrahim Traorè",
        "state": "starter",
-       "badge": "U"
+       "badge": "(U)"
       },
       {
-       "name": "Edoardo Vianello",
+       "name": "Paul McCartney",
        "state": "starter"
       },
       {
-       "name": "Hillary Clinton",
-       "state": "starter"
-      },
-      {
-       "name": "Giovanni Allevi",
+       "name": "Renato Brunetta",
        "state": "starter",
        "badge": "(C)"
       },
       {
-       "name": "Mogol",
+       "name": "Nicolas Sarkozy",
+       "state": "starter"
+      },
+      {
+       "name": "Volodymyr Zelensky",
+       "state": "starter"
+      },
+      {
+       "name": "Marcello Dell'Utri",
+       "state": "starter"
+      },
+      {
+       "name": "Roberto Formigoni",
+       "state": "starter"
+      },
+      {
+       "name": "Ali Khamenei",
+       "state": "dead",
+       "points": 14
+      },
+      {
+       "name": "Luigi Mangione",
+       "state": "starter"
+      },
+      {
+       "name": "Sheikh Hasina",
+       "state": "starter"
+      },
+      {
+       "name": "Maria Corina Machado",
        "state": "starter"
       }
      ],
      "reserves": [
       {
-       "name": "Akihito",
+       "name": "Eyal Zamir",
        "state": "promoted"
       },
       {
-       "name": "Giorgio Moroder",
+       "name": "Rita Pavone",
        "state": "bench"
       },
       {
-       "name": "Giovanni Rana",
+       "name": "Brian Michael Johnson",
        "state": "bench"
       },
       {
-       "name": "Art Garfunkel",
+       "name": "Ronnie Coleman",
        "state": "bench"
       },
       {
-       "name": "Paul Simon",
+       "name": "Bill Clinton",
        "state": "bench"
       },
       {
-       "name": "Paola Barale",
+       "name": "Dino Zoff",
        "state": "bench"
       },
       {
-       "name": "Dolly Parton",
-       "state": "dead",
-       "points": 10.0
-      },
-      {
-       "name": "Terence Hill",
+       "name": "Mario Mori",
        "state": "bench"
       },
       {
-       "name": "Memo Remigi",
+       "name": "Luciano Benetton",
        "state": "bench"
       },
       {
-       "name": "Guillermo Mariotto",
+       "name": "Marco Tronchetti Provera",
        "state": "bench"
       },
       {
-       "name": "Dustin Hoffman",
+       "name": "Giuliano Amato",
        "state": "bench"
+      },
+      {
+       "name": "Roberto Formigoni",
+       "state": "starter"
       }
      ]
     },
@@ -703,7 +598,7 @@
        "state": "active"
       },
       {
-       "badge": "U",
+       "badge": "(U)",
        "name": "John Cena",
        "state": "active"
       }
@@ -711,206 +606,104 @@
      "teamName": "FALCE E MANTELLO ☭"
     },
     {
-     "participant": "Koj",
-     "teamName": "BOIA CHI MOLLA",
-     "module": "4-4-2",
-     "coach": "Alex Ferguson",
+     "participant": "Marco",
+     "teamName": "Grande Torino",
+     "module": "5-4-1",
+     "coach": "Gianni Vasino",
      "starters": [
       {
-       "name": "Andrea Diprè",
+       "name": "Vincenzo Mollica",
        "state": "starter"
       },
       {
-       "name": "Robert De Niro",
+       "name": "Giampiero Gasperini",
        "state": "starter"
       },
       {
-       "name": "Gino Paoli",
-       "state": "dead",
-       "points": 9
-      },
-      {
-       "name": "Giovanni Rana",
+       "name": "Loretta Goggi",
        "state": "starter"
       },
       {
-       "name": "Donatella Versace",
+       "name": "Don DeLillo",
+       "state": "starter",
+       "badge": "(C)"
+      },
+      {
+       "name": "Achille Costacurta",
        "state": "starter"
       },
       {
-       "name": "Massimo Moratti",
+       "name": "John Cullum",
        "state": "starter"
       },
       {
-       "name": "Lino Banfi",
-       "state": "starter"
-      },
-      {
-       "name": "Clint Eastwood",
+       "name": "Wilma De Angelis",
        "state": "dead",
        "points": 4
       },
       {
-       "name": "Madonna",
+       "name": "Ralph Lauren",
        "state": "starter"
       },
       {
-       "name": "Terence Hill",
+       "name": "Hervé Barmasse",
        "state": "starter",
-       "badge": "(C)"
+       "badge": "(U)"
       },
       {
-       "name": "Lapo Elkann",
-       "state": "starter",
-       "badge": "U"
-      }
-     ],
-     "reserves": [
-      {
-       "name": "Nino Frassica",
-       "state": "promoted"
-      },
-      {
-       "name": "Cara Delevingne",
-       "state": "promoted"
-      },
-      {
-       "name": "Sophia Loren",
-       "state": "bench"
-      },
-      {
-       "name": "Dan Peterson",
-       "state": "bench"
-      },
-      {
-       "name": "Luciano Benetton",
-       "state": "bench"
-      },
-      {
-       "name": "Donatella Rettore",
-       "state": "bench"
-      },
-      {
-       "name": "Jake Lloyd",
-       "state": "bench"
-      },
-      {
-       "name": "Bill Cosby",
-       "state": "bench"
-      },
-      {
-       "name": "Michael Douglas",
-       "state": "bench"
-      },
-      {
-       "name": "Michael Caine",
-       "state": "dead",
-       "points": 3.5
-      },
-      {
-       "name": "Camilla Parker Bowles",
-       "state": "bench"
-      }
-     ]
-    },
-    {
-     "participant": "Filo",
-     "teamName": "CCCP (Col Cazzo Che Perisco)",
-     "module": "3-4-2-1",
-     "coach": "Fedele Confalonieri",
-     "starters": [
-      {
-       "name": "Ibrahim Traorè",
-       "state": "starter",
-       "badge": "U"
-      },
-      {
-       "name": "Paul McCartney",
+       "name": "Massimo Fini",
        "state": "starter"
       },
       {
-       "name": "Renato Brunetta",
-       "state": "starter",
-       "badge": "(C)"
-      },
-      {
-       "name": "Nicolas Sarkozy",
-       "state": "starter"
-      },
-      {
-       "name": "Volodymyr Zelensky",
-       "state": "starter"
-      },
-      {
-       "name": "Marcello Dell'Utri",
-       "state": "starter"
-      },
-      {
-       "name": "Roberto Formigoni",
-       "state": "starter"
-      },
-      {
-       "name": "Ali Khamenei",
-       "state": "dead",
-       "points": 14
-      },
-      {
-       "name": "Luigi Mangione",
-       "state": "starter"
-      },
-      {
-       "name": "Sheikh Hasina",
-       "state": "starter"
-      },
-      {
-       "name": "Maria Corina Machado",
+       "name": "Angelo Domenighini",
        "state": "starter"
       }
      ],
      "reserves": [
       {
-       "name": "Eyal Zamir",
+       "name": "Yoko Ono",
        "state": "promoted"
       },
       {
-       "name": "Rita Pavone",
+       "name": "Fabrizio Corona",
        "state": "bench"
       },
       {
-       "name": "Brian Michael Johnson",
+       "name": "Giobbe Covatta",
        "state": "bench"
       },
       {
-       "name": "Ronnie Coleman",
+       "name": "Maluma",
        "state": "bench"
       },
       {
-       "name": "Bill Clinton",
+       "name": "Robert Duvall",
+       "state": "dead",
+       "points": 2.5
+      },
+      {
+       "name": "Marco Furlan",
        "state": "bench"
       },
       {
-       "name": "Dino Zoff",
+       "name": "Stefania Sandrelli",
        "state": "bench"
       },
       {
-       "name": "Mario Mori",
+       "name": "Malcolm McDowell",
        "state": "bench"
       },
       {
-       "name": "Luciano Benetton",
+       "name": "Arrigo Sacchi",
        "state": "bench"
       },
       {
-       "name": "Marco Tronchetti Provera",
+       "name": "Anna Maria Mazzamauro",
        "state": "bench"
       },
       {
-       "name": "Giuliano Amato",
+       "name": "Christian De Sica",
        "state": "bench"
-      },
-      {
-       "name": "Roberto Formigoni",
-       "state": "starter"
       }
      ]
     },
@@ -932,7 +725,7 @@
       {
        "name": "Julija Borisovna Abrosimova",
        "state": "starter",
-       "badge": "U"
+       "badge": "(U)"
       },
       {
        "name": "Anna Dello Russo",
@@ -1016,6 +809,315 @@
      ]
     },
     {
+     "participant": "Tullo",
+     "teamName": "L'ARIA CHE STIRA",
+     "module": "3-4-3",
+     "coach": "Zdenek Zeman",
+     "starters": [
+      {
+       "name": "Harvey Weinstein",
+       "state": "starter"
+      },
+      {
+       "name": "Edward duca di Kent",
+       "state": "starter"
+      },
+      {
+       "name": "Andrea Diprè",
+       "state": "starter"
+      },
+      {
+       "name": "Massimo Moratti",
+       "state": "starter"
+      },
+      {
+       "name": "Vittorio Feltri",
+       "state": "starter"
+      },
+      {
+       "name": "Bill Cosby",
+       "state": "starter",
+       "badge": "(C)"
+      },
+      {
+       "name": "Nicola Di Bari",
+       "state": "starter"
+      },
+      {
+       "name": "6ix9ine",
+       "state": "starter",
+       "badge": "(U)"
+      },
+      {
+       "name": "Luciano Benetton",
+       "state": "starter"
+      },
+      {
+       "name": "Francesco Guccini",
+       "state": "dead",
+       "points": 14
+      },
+      {
+       "name": "Corrado Augias",
+       "state": "dead",
+       "points": 9
+      }
+     ],
+     "reserves": [
+      {
+       "name": "Marcello Dell'Utri",
+       "state": "promoted"
+      },
+      {
+       "name": "Camillo Ruini",
+       "state": "dead",
+       "points": 2.5
+      },
+      {
+       "name": "Sepp Blatter",
+       "state": "promoted"
+      },
+      {
+       "name": "Adriano Leite Ribeiro",
+       "state": "bench"
+      },
+      {
+       "name": "Adriano Celentano",
+       "state": "bench"
+      },
+      {
+       "name": "Romano Prodi",
+       "state": "bench"
+      },
+      {
+       "name": "Dario Argento",
+       "state": "bench"
+      },
+      {
+       "name": "Yoko Ono",
+       "state": "bench"
+      },
+      {
+       "name": "Roberto Boninsegna",
+       "state": "bench"
+      },
+      {
+       "name": "Art Garfunkel",
+       "state": "bench"
+      },
+      {
+       "name": "Paolo Conte",
+       "state": "bench"
+      }
+     ]
+    },
+    {
+     "coach": "Sir Alex Ferguson",
+     "module": "3-5-2",
+     "participant": "Thomas",
+     "reserves": [
+      {
+       "name": "Joe Biden",
+       "state": "promoted"
+      },
+      {
+       "name": "Recep Tayyip Erdoğan",
+       "state": "promoted"
+      },
+      {
+       "name": "Bob Dylan",
+       "state": "promoted"
+      },
+      {
+       "name": "Eric Clapton",
+       "state": "promoted"
+      },
+      {
+       "name": "Adriano Galliani",
+       "state": "bench"
+      },
+      {
+       "name": "Nick Mason",
+       "state": "bench"
+      },
+      {
+       "name": "Loredana Bertè",
+       "state": "bench"
+      },
+      {
+       "name": "Ahmad al-Shara' \"Al-Jolani\"",
+       "state": "bench"
+      },
+      {
+       "name": "Ronaldo il fenomeno",
+       "state": "bench"
+      },
+      {
+       "name": "Paul McCartney",
+       "state": "bench"
+      },
+      {
+       "name": "Bola Ahmed Adekunle Tinubu",
+       "state": "bench"
+      }
+     ],
+     "starters": [
+      {
+       "name": "Ali Khamenei",
+       "points": 14,
+       "state": "dead"
+      },
+      {
+       "name": "Umberto Bossi",
+       "points": 16,
+       "state": "dead"
+      },
+      {
+       "name": "Lele Mora",
+       "state": "active"
+      },
+      {
+       "name": "Carlo Rubbia",
+       "state": "active"
+      },
+      {
+       "name": "Warren Buffett",
+       "points": 4,
+       "state": "dead"
+      },
+      {
+       "name": "Clint Eastwood",
+       "points": 4,
+       "state": "dead"
+      },
+      {
+       "name": "Beatrice di Oranje-Nassau",
+       "state": "active"
+      },
+      {
+       "name": "Joan Baez",
+       "state": "active"
+      },
+      {
+       "name": "Anthony Hopkins",
+       "state": "active"
+      },
+      {
+       "badge": "(U)",
+       "name": "Mohamed Lamine Saida \"Simba La Rue\"",
+       "state": "active"
+      },
+      {
+       "badge": "(C)",
+       "name": "Andrea Diprè",
+       "state": "active"
+      }
+     ],
+     "teamName": "LEGA - Liberi e Goliardici Attempati"
+    },
+    {
+     "participant": "Gab",
+     "teamName": "SOPRA LA PANCA",
+     "module": "3-5-2",
+     "coach": "Dan Peterson",
+     "starters": [
+      {
+       "name": "Giuliano Ferrara",
+       "state": "starter"
+      },
+      {
+       "name": "Liliana Segre",
+       "state": "starter"
+      },
+      {
+       "name": "Mina",
+       "state": "starter"
+      },
+      {
+       "name": "Achille Occhetto",
+       "state": "starter"
+      },
+      {
+       "name": "Willie Nelson",
+       "state": "starter"
+      },
+      {
+       "name": "Valentino",
+       "state": "dead",
+       "points": 7
+      },
+      {
+       "name": "Sofia Goggia",
+       "state": "starter",
+       "badge": "(U)"
+      },
+      {
+       "name": "Edoardo Vianello",
+       "state": "starter"
+      },
+      {
+       "name": "Hillary Clinton",
+       "state": "starter"
+      },
+      {
+       "name": "Giovanni Allevi",
+       "state": "starter",
+       "badge": "(C)"
+      },
+      {
+       "name": "Mogol",
+       "state": "starter"
+      }
+     ],
+     "reserves": [
+      {
+       "name": "Akihito",
+       "state": "promoted"
+      },
+      {
+       "name": "Giorgio Moroder",
+       "state": "bench"
+      },
+      {
+       "name": "Giovanni Rana",
+       "state": "bench"
+      },
+      {
+       "name": "Art Garfunkel",
+       "state": "bench"
+      },
+      {
+       "name": "Paul Simon",
+       "state": "bench"
+      },
+      {
+       "name": "Paola Barale",
+       "state": "bench"
+      },
+      {
+       "name": "Dolly Parton",
+       "state": "dead",
+       "points": 10.0
+      },
+      {
+       "name": "Terence Hill",
+       "state": "bench"
+      },
+      {
+       "name": "Memo Remigi",
+       "state": "bench"
+      },
+      {
+       "name": "Guillermo Mariotto",
+       "state": "bench"
+      },
+      {
+       "name": "Dustin Hoffman",
+       "state": "bench"
+      }
+     ]
+    },
+    {
      "participant": "Brando",
      "teamName": "TEAM GOLOIDI",
      "module": "4-4-2",
@@ -1053,7 +1155,7 @@
       {
        "name": "Demi Lovato",
        "state": "active",
-       "badge": "U"
+       "badge": "(U)"
       },
       {
        "name": "Vasco Rossi",
@@ -1112,108 +1214,6 @@
       },
       {
        "name": "Luiz Inacio Lula da Silva",
-       "state": "bench"
-      }
-     ]
-    },
-    {
-     "participant": "Marco",
-     "teamName": "Grande Torino",
-     "module": "5-4-1",
-     "coach": "Gianni Vasino",
-     "starters": [
-      {
-       "name": "Vincenzo Mollica",
-       "state": "starter"
-      },
-      {
-       "name": "Giampiero Gasperini",
-       "state": "starter"
-      },
-      {
-       "name": "Loretta Goggi",
-       "state": "starter"
-      },
-      {
-       "name": "Don DeLillo",
-       "state": "starter",
-       "badge": "(C)"
-      },
-      {
-       "name": "Achille Costacurta",
-       "state": "starter"
-      },
-      {
-       "name": "John Cullum",
-       "state": "starter"
-      },
-      {
-       "name": "Wilma De Angelis",
-       "state": "dead",
-       "points": 4
-      },
-      {
-       "name": "Ralph Lauren",
-       "state": "starter"
-      },
-      {
-       "name": "Hervé Barmasse",
-       "state": "starter",
-       "badge": "U"
-      },
-      {
-       "name": "Massimo Fini",
-       "state": "starter"
-      },
-      {
-       "name": "Angelo Domenighini",
-       "state": "starter"
-      }
-     ],
-     "reserves": [
-      {
-       "name": "Yoko Ono",
-       "state": "promoted"
-      },
-      {
-       "name": "Fabrizio Corona",
-       "state": "bench"
-      },
-      {
-       "name": "Giobbe Covatta",
-       "state": "bench"
-      },
-      {
-       "name": "Maluma",
-       "state": "bench"
-      },
-      {
-       "name": "Robert Duvall",
-       "state": "dead",
-       "points": 2.5
-      },
-      {
-       "name": "Marco Furlan",
-       "state": "bench"
-      },
-      {
-       "name": "Stefania Sandrelli",
-       "state": "bench"
-      },
-      {
-       "name": "Malcolm McDowell",
-       "state": "bench"
-      },
-      {
-       "name": "Arrigo Sacchi",
-       "state": "bench"
-      },
-      {
-       "name": "Anna Maria Mazzamauro",
-       "state": "bench"
-      },
-      {
-       "name": "Christian De Sica",
        "state": "bench"
       }
      ]
