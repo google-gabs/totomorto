@@ -2318,6 +2318,517 @@
      ]
     }
    ]
+  },
+  "2024": {
+   "standings": [
+    {
+     "participant": "Koj",
+     "teamName": "BOIA CHI MOLLA",
+     "module": "4-4-2",
+     "points": 42.0,
+     "deadCount": 2,
+     "deaths": [
+      {
+       "name": "Gigi Riva",
+       "age": 79,
+       "date": "2024-01-22",
+       "points": 21
+      },
+      {
+       "name": "Jerry West",
+       "age": 86,
+       "date": "2024-06-12",
+       "points": 21.0
+      }
+     ]
+    },
+    {
+     "participant": "Brando",
+     "teamName": "TEAM GOLOIDI",
+     "module": "4-4-2",
+     "points": 16.5,
+     "deadCount": 2,
+     "deaths": [
+      {
+       "name": "Gigi Riva",
+       "age": 79,
+       "date": "2024-01-22",
+       "points": 10.5
+      },
+      {
+       "name": "Alain Delon",
+       "age": 88,
+       "date": "2024-08-18",
+       "points": 6.0
+      }
+     ]
+    },
+    {
+     "participant": "Gab",
+     "teamName": "SOPRA LA PANCA",
+     "module": "3-5-2",
+     "points": 0,
+     "deadCount": 0,
+     "deaths": []
+    },
+    {
+     "participant": "Marco",
+     "teamName": "Grande Torino",
+     "module": "5-4-1",
+     "points": 0,
+     "deadCount": 0,
+     "deaths": []
+    }
+   ],
+   "deathLog": [
+    {
+     "date": "2024-08-18",
+     "name": "Alain Delon",
+     "age": 88,
+     "detail": "Brando",
+     "awards": [
+      {
+       "participant": "Brando",
+       "points": 6.0
+      }
+     ]
+    },
+    {
+     "date": "2024-06-12",
+     "name": "Jerry West",
+     "age": 86,
+     "detail": "Koj",
+     "awards": [
+      {
+       "participant": "Koj",
+       "points": 21.0
+      }
+     ]
+    },
+    {
+     "date": "2024-01-22",
+     "name": "Gigi Riva",
+     "age": 79,
+     "detail": "Brando · Koj",
+     "awards": [
+      {
+       "participant": "Brando",
+       "points": 10.5
+      },
+      {
+       "participant": "Koj",
+       "points": 21
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "participant": "Koj",
+     "teamName": "BOIA CHI MOLLA",
+     "module": "4-4-2",
+     "coach": "Jerry West",
+     "starters": [
+      {
+       "name": "Emilio Fede",
+       "state": "active"
+      },
+      {
+       "name": "Céline Dion",
+       "state": "active"
+      },
+      {
+       "name": "Gino Paoli",
+       "state": "active",
+       "badge": "(C)"
+      },
+      {
+       "name": "Giovanni Rana",
+       "state": "active"
+      },
+      {
+       "name": "Donatella Versace",
+       "state": "active"
+      },
+      {
+       "name": "Francesco Principato (Franchino)",
+       "state": "active"
+      },
+      {
+       "name": "Lino Banfi",
+       "state": "active"
+      },
+      {
+       "name": "Clint Eastwood",
+       "state": "active"
+      },
+      {
+       "name": "Madonna",
+       "state": "active"
+      },
+      {
+       "name": "Gigi Riva",
+       "state": "dead",
+       "points": 21
+      },
+      {
+       "name": "Lapo Elkann",
+       "state": "active",
+       "badge": "(U)"
+      }
+     ],
+     "reserves": [
+      {
+       "name": "Andrea Diprè",
+       "state": "promoted",
+       "promotedFor": "Gigi Riva",
+       "promotedDate": "2024-01-22"
+      },
+      {
+       "name": "Cara Delevingne",
+       "state": "bench"
+      },
+      {
+       "name": "Sophia Loren",
+       "state": "bench"
+      },
+      {
+       "name": "Mel Brooks",
+       "state": "bench"
+      },
+      {
+       "name": "Luciano Benetton",
+       "state": "bench"
+      },
+      {
+       "name": "Donatella Rettore",
+       "state": "bench"
+      },
+      {
+       "name": "Jake Lloyd",
+       "state": "bench"
+      },
+      {
+       "name": "Massimo Boldi",
+       "state": "bench"
+      },
+      {
+       "name": "Michael Douglas",
+       "state": "bench"
+      },
+      {
+       "name": "Michael Caine",
+       "state": "bench"
+      },
+      {
+       "name": "Camilla Parker Bowles",
+       "state": "bench"
+      }
+     ]
+    },
+    {
+     "participant": "Marco",
+     "teamName": "Grande Torino",
+     "module": "5-4-1",
+     "coach": "Gianni Vasino",
+     "starters": [
+      {
+       "name": "Vincenzo Mollica",
+       "state": "active"
+      },
+      {
+       "name": "Giampiero Gasperini",
+       "state": "active"
+      },
+      {
+       "name": "Loretta Goggi",
+       "state": "active"
+      },
+      {
+       "name": "Don DeLillo",
+       "state": "active",
+       "badge": "(C)"
+      },
+      {
+       "name": "Maria Sofia Federico",
+       "state": "active",
+       "badge": "(U)"
+      },
+      {
+       "name": "John Cullum",
+       "state": "active"
+      },
+      {
+       "name": "Wilma De Angelis",
+       "state": "active"
+      },
+      {
+       "name": "Ralph Lauren",
+       "state": "active"
+      },
+      {
+       "name": "Hervé Barmasse",
+       "state": "active"
+      },
+      {
+       "name": "Massimo Fini",
+       "state": "active"
+      },
+      {
+       "name": "Angelo Domenighini",
+       "state": "active"
+      }
+     ],
+     "reserves": [
+      {
+       "name": "Yoko Ono",
+       "state": "bench"
+      },
+      {
+       "name": "Massimo Gramellini",
+       "state": "bench"
+      },
+      {
+       "name": "Giobbe Covatta",
+       "state": "bench"
+      },
+      {
+       "name": "Pippo Baudo",
+       "state": "bench"
+      },
+      {
+       "name": "Robert Duvall",
+       "state": "bench"
+      },
+      {
+       "name": "Marco Furlan",
+       "state": "bench"
+      },
+      {
+       "name": "Stefania Sandrelli",
+       "state": "bench"
+      },
+      {
+       "name": "Maurizio Costanzo",
+       "state": "bench"
+      },
+      {
+       "name": "Arrigo Sacchi",
+       "state": "bench"
+      },
+      {
+       "name": "Bruno Pizzul",
+       "state": "bench"
+      },
+      {
+       "name": "Sandra Milo",
+       "state": "bench"
+      }
+     ]
+    },
+    {
+     "participant": "Gab",
+     "teamName": "SOPRA LA PANCA",
+     "module": "3-5-2",
+     "coach": "Dan Peterson",
+     "starters": [
+      {
+       "name": "Dino Zoff",
+       "state": "active"
+      },
+      {
+       "name": "Liliana Segre",
+       "state": "active"
+      },
+      {
+       "name": "Mina",
+       "state": "active"
+      },
+      {
+       "name": "Kendra Sunderland",
+       "state": "active",
+       "badge": "(U)"
+      },
+      {
+       "name": "Achille Occhetto",
+       "state": "active"
+      },
+      {
+       "name": "Arnaldo Pomodoro",
+       "state": "active"
+      },
+      {
+       "name": "Valentino",
+       "state": "active"
+      },
+      {
+       "name": "Papa Francesco",
+       "state": "active"
+      },
+      {
+       "name": "Iginio Massari",
+       "state": "active"
+      },
+      {
+       "name": "Giovanni Allevi",
+       "state": "active"
+      },
+      {
+       "name": "Nicola Pietrangeli",
+       "state": "active",
+       "badge": "(C)"
+      }
+     ],
+     "reserves": [
+      {
+       "name": "Akihito",
+       "state": "bench"
+      },
+      {
+       "name": "Lorenzo Buffon",
+       "state": "bench"
+      },
+      {
+       "name": "Giovanni Rana",
+       "state": "bench"
+      },
+      {
+       "name": "Art Garfunkel",
+       "state": "bench"
+      },
+      {
+       "name": "Paul Simon",
+       "state": "bench"
+      },
+      {
+       "name": "Paola Barale",
+       "state": "bench"
+      },
+      {
+       "name": "Dolly Parton",
+       "state": "bench"
+      },
+      {
+       "name": "Terence Hill",
+       "state": "bench"
+      },
+      {
+       "name": "Carlo De Benedetti",
+       "state": "bench"
+      },
+      {
+       "name": "Guillermo Mariotto",
+       "state": "bench"
+      },
+      {
+       "name": "Nico Hulkenberg",
+       "state": "bench"
+      }
+     ]
+    },
+    {
+     "participant": "Brando",
+     "teamName": "TEAM GOLOIDI",
+     "module": "4-4-2",
+     "coach": "Margaret Smith",
+     "starters": [
+      {
+       "name": "Mago Silvan",
+       "state": "active",
+       "badge": "(C)"
+      },
+      {
+       "name": "Johnny Dorelli",
+       "state": "active"
+      },
+      {
+       "name": "Tony Renis",
+       "state": "active"
+      },
+      {
+       "name": "Gérard Depardieu",
+       "state": "active"
+      },
+      {
+       "name": "Dario Argento",
+       "state": "active"
+      },
+      {
+       "name": "Keith Richards",
+       "state": "active"
+      },
+      {
+       "name": "Steve Gadd",
+       "state": "active"
+      },
+      {
+       "name": "Demi Lovato",
+       "state": "active",
+       "badge": "(U)"
+      },
+      {
+       "name": "Elena Cecchettin",
+       "state": "active"
+      },
+      {
+       "name": "Bruce Springsteen",
+       "state": "active"
+      },
+      {
+       "name": "Renato Pozzetto",
+       "state": "active"
+      }
+     ],
+     "reserves": [
+      {
+       "name": "Michelle Philips",
+       "state": "bench"
+      },
+      {
+       "name": "Peppino di Capri",
+       "state": "bench"
+      },
+      {
+       "name": "Hayao Miyazaki",
+       "state": "bench"
+      },
+      {
+       "name": "Joe Perry",
+       "state": "bench"
+      },
+      {
+       "name": "Alain Delon",
+       "state": "dead",
+       "points": 6.0
+      },
+      {
+       "name": "Giancarlo Cito",
+       "state": "bench"
+      },
+      {
+       "name": "Adriano Celentano",
+       "state": "bench"
+      },
+      {
+       "name": "Bugo",
+       "state": "bench"
+      },
+      {
+       "name": "Elly Schlein",
+       "state": "bench"
+      },
+      {
+       "name": "Aleksandr Dugin",
+       "state": "bench"
+      },
+      {
+       "name": "Gigi Riva",
+       "state": "dead",
+       "points": 10.5
+      }
+     ]
+    }
+   ]
   }
  },
  "palmares": [
