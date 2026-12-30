@@ -2364,17 +2364,24 @@
      ]
     },
     {
-     "participant": "Gab",
-     "teamName": "SOPRA LA PANCA",
-     "module": "3-5-2",
-     "points": 0,
-     "deadCount": 0,
-     "deaths": []
-    },
-    {
      "participant": "Marco",
      "teamName": "Grande Torino",
      "module": "5-4-1",
+     "points": 5,
+     "deadCount": 1,
+     "deaths": [
+      {
+       "name": "Sandra Milo",
+       "age": 90,
+       "date": "2024-01-29",
+       "points": 5
+      }
+     ]
+    },
+    {
+     "participant": "Gab",
+     "teamName": "SOPRA LA PANCA",
+     "module": "3-5-2",
      "points": 0,
      "deadCount": 0,
      "deaths": []
@@ -2402,6 +2409,18 @@
       {
        "participant": "Koj",
        "points": 21.0
+      }
+     ]
+    },
+    {
+     "date": "2024-01-29",
+     "name": "Sandra Milo",
+     "age": 90,
+     "detail": "Marco",
+     "awards": [
+      {
+       "participant": "Marco",
+       "points": 5
       }
      ]
     },
@@ -2622,7 +2641,8 @@
       },
       {
        "name": "Sandra Milo",
-       "state": "bench"
+       "state": "dead",
+       "points": 5
       }
      ]
     },
