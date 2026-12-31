@@ -225,7 +225,7 @@ fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => {
   [...d.palmares].reverse().forEach(p=>{ byYear[p.year]=p.winner.split(' e ').map(w=>{prog[w]=(prog[w]||0)+1; return {name:w,stars:prog[w]};}); });
   const last=d.palmares[0];
   document.getElementById('palmares').innerHTML = `<div class="champ"><div class="cup">🏆</div><div class="yr">Campione ${last.year}</div><div class="wn">${byYear[last.year].map(x=>`${x.name} ${'★'.repeat(x.stars)}`).join('<br>')}</div></div>` + d.palmares.slice(1).map(p => `<div class="pal"><span class="yr">${p.year}</span>${byYear[p.year].map(x=>`<span class="wn">${x.name} <span class="titles">${'★'.repeat(x.stars)}</span></span>`).join('')}${p.winner.includes(' e ')?'<span class="team">(ex aequo)</span>':''}</div>`).join('');
-  document.getElementById('updated').textContent = 'Aggiornato il ' + d.updatedAt.split('-').reverse().join('/') + ' · Controllo decessi quotidiano automatico';
+  document.getElementById('updated').textContent = 'Controllo decessi quotidiano automatico';
   render();
 });
 function saveHash() {
