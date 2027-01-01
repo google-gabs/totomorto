@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30",
+ "updatedAt": "2027-01-01",
  "seasons": {
   "2027": {
    "standings": [],
@@ -2852,6 +2852,10 @@
   }
  },
  "palmares": [
+  {
+   "year": 2026,
+   "winner": "Thomas"
+  },
   {
    "winner": "Gab",
    "year": 2025
